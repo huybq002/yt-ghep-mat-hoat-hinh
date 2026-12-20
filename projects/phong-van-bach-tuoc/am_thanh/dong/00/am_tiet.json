@@ -1,47 +1,62 @@
 [
  {
-  "chu": "Hôm",
+  "chu": "Bạch",
   "bat_dau": 0.1,
-  "ket_thuc": 0.315
- },
- {
-  "chu": "nay",
-  "bat_dau": 0.315,
-  "ket_thuc": 0.571
- },
- {
-  "chu": "bạch",
-  "bat_dau": 0.705,
-  "ket_thuc": 0.92
+  "ket_thuc": 0.346
  },
  {
   "chu": "tuộc",
-  "bat_dau": 0.92,
-  "ket_thuc": 1.094
+  "bat_dau": 0.346,
+  "ket_thuc": 0.52
  },
  {
   "chu": "đi",
-  "bat_dau": 1.094,
-  "ket_thuc": 1.227
+  "bat_dau": 0.52,
+  "ket_thuc": 0.674
  },
  {
   "chu": "phỏng",
-  "bat_dau": 1.227,
-  "ket_thuc": 1.473
+  "bat_dau": 0.674,
+  "ket_thuc": 0.909
  },
  {
   "chu": "vấn",
-  "bat_dau": 1.473,
-  "ket_thuc": 1.627
+  "bat_dau": 0.909,
+  "ket_thuc": 1.176
  },
  {
-  "chu": "xin",
-  "bat_dau": 1.627,
-  "ket_thuc": 1.811
+  "chu": "Đầu",
+  "bat_dau": 1.853,
+  "ket_thuc": 2.14
  },
  {
-  "chu": "việc",
-  "bat_dau": 1.811,
-  "ket_thuc": 1.995
+  "chu": "thì",
+  "bat_dau": 2.14,
+  "ket_thuc": 2.325
+ },
+ {
+  "chu": "nghiêm",
+  "bat_dau": 2.325,
+  "ket_thuc": 2.55
+ },
+ {
+  "chu": "túc",
+  "bat_dau": 2.55,
+  "ket_thuc": 2.765
+ },
+ {
+  "chu": "Tay",
+  "bat_dau": 3.452,
+  "ket_thuc": 3.687
+ },
+ {
+  "chu": "thì",
+  "bat_dau": 3.687,
+  "ket_thuc": 3.861
+ },
+ {
+  "chu": "không",
+  "bat_dau": 3.861,
+  "ket_thuc": 4.159
  }
 ]

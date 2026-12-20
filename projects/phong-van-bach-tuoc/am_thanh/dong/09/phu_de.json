@@ -1,62 +1,37 @@
 [
  {
-  "chu": "TUẦN",
-  "bat_dau": 0.117,
-  "ket_thuc": 0.29
+  "chu": "TỤI",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.285
  },
  {
-  "chu": "SAU",
-  "bat_dau": 0.29,
-  "ket_thuc": 0.54
+  "chu": "EM",
+  "bat_dau": 0.285,
+  "ket_thuc": 0.447
  },
  {
-  "chu": "Á",
-  "bat_dau": 0.54,
-  "ket_thuc": 0.771
+  "chu": "ĐÒI",
+  "bat_dau": 0.447,
+  "ket_thuc": 0.568
  },
  {
-  "chu": "TÔI",
-  "bat_dau": 1.433,
-  "ket_thuc": 1.519
+  "chu": "LƯƠNG",
+  "bat_dau": 0.568,
+  "ket_thuc": 0.745
  },
  {
-  "chu": "LÀM",
-  "bat_dau": 1.519,
-  "ket_thuc": 1.712
- },
- {
-  "chu": "XONG",
-  "bat_dau": 1.712,
-  "ket_thuc": 1.913
+  "chu": "RIÊNG",
+  "bat_dau": 0.745,
+  "ket_thuc": 0.947
  },
  {
   "chu": "TÁM",
-  "bat_dau": 1.913,
-  "ket_thuc": 2.115
+  "bat_dau": 1.469,
+  "ket_thuc": 1.655
  },
  {
-  "chu": "CÁI",
-  "bat_dau": 2.115,
-  "ket_thuc": 2.298
- },
- {
-  "chu": "BÁO CÁO",
-  "bat_dau": 2.298,
-  "ket_thuc": 2.683
- },
- {
-  "chu": "TRONG",
-  "bat_dau": 2.683,
-  "ket_thuc": 2.856
- },
- {
-  "chu": "MỘT",
-  "bat_dau": 2.856,
-  "ket_thuc": 2.981
- },
- {
-  "chu": "PHÚT",
-  "bat_dau": 2.981,
-  "ket_thuc": 3.173
+  "chu": "PHẦN",
+  "bat_dau": 1.655,
+  "ket_thuc": 1.864
  }
 ]

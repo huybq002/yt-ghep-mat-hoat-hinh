@@ -178,94 +178,42 @@ function draw(f){
   ctx.save();ctx.translate(W/2,H*.45);ctx.scale(zp,zp);ctx.translate(-W/2,-H*.45);
   const talk=(sp)=>TIM.dong[si].sp===sp&&t>=TIM.dong[si].start&&t<=TIM.dong[si].end;
   const nod=Math.sin(step(t,12)*9)*6;
-  if(si===0){ // bạch tuộc lo lắng đi phỏng vấn
+  const TIPS=[[70,70],[50,230],[60,560],[130,780],[930,310],[1270,610],[900,830],[480,850]];
+  if(si===0){
     const P=photo('o11',0,0,1280,864,520);
-    const lk=[Math.sin(step(t,6)*2)*.6,.2];
-    goog(P,440,186,26,{px:lk[0],py:lk[1],pr:.2,blink:blinkAt(t,1)});goog(P,498,176,26,{px:lk[0],py:lk[1],pr:.2,blink:blinkAt(t,1)});
-    const [hx,hy]=P.m(560,170);sweat(hx,hy,t);sweat(hx-380,hy+20,t+.4,.8);
-    chip('NGÀY PHỎNG VẤN');
+    goog(P,440,186,26,{px:Math.sin(step(t,6)*2)*.6,py:.2,pr:.2,blink:blinkAt(t,1)});goog(P,498,176,26,{px:Math.sin(step(t,6)*2)*.6,py:.2,pr:.2,blink:blinkAt(t,1)});
+    chip('PHỎNG VẤN XIN VIỆC');
   }
-  if([1,3,6,12].includes(si)){ // sếp chó
+  if([1,4,7,10,12].includes(si)){ // sếp chó
     const P=photo('d2',300,150,760,800,440+(talk('D')?nod*.3:0));
-    const shock=si===6?.0:0;
-    const o={px:Math.sin(step(t,6)*1.3)*.15,py:.15,pr:.33,brow:si===6?0:1};
+    const last=si===12;
+    const o={px:Math.sin(step(t,6)*1.3)*.15,py:.15,pr:.33,brow:1};
     goog(P,805,420,40,o);goog(P,958,430,40,o);
     chip('SẾP CHÓ');
-    if(si===6){stamp('ĐƯỢC NHẬN',W/2,1260,-.08,ts-1.3,'#16A34A');}
-    if(si===12){ // việc x9 / lương x1
-      ctx.save();ctx.fillStyle='rgba(0,0,0,.72)';ctx.beginPath();ctx.roundRect(60,940,960,340,24);ctx.fill();ctx.restore();
-      const a=eOC((ts-1.2)/.8),b=eOC((ts-2.6)/.4);
-      ctx.save();ctx.font='800 54px MS';ctx.fillStyle='#fff';ctx.textAlign='left';ctx.fillText('VIỆC ×9',100,1010);ctx.fillText('LƯƠNG ×1',100,1150);ctx.restore();
-      for(let k=0;k<9;k++){const e=Math.min(1,Math.max(0,a*9-k));ctx.fillStyle='#35D0FF';ctx.fillRect(100+k*96,1035,86*e,56);}
-      ctx.fillStyle='#FFE14A';ctx.fillRect(100,1175,86*b,56);
-    }
+    if(si===10)stamp('NHẬN 8 TAY',W/2,1300,-.08,ts-1.5,'#16A34A');
+    if(last)stamp('KHÔNG CẦN ĐẦU',W/2,1260,-.08,ts-.5,'#E51414');
   }
-  if(si===2){ // tám việc cùng lúc
-    const P=photo('o11',150,0,900,864*.9,470);
-    goog(P,440,186,28,{px:.0,py:-.3,pr:.33});goog(P,498,176,28,{px:.0,py:-.3,pr:.33});
-    const n=Math.min(8,Math.floor(ts*5)+1);
-    outlined('×'+n,W/2,350,120,'#7DFFC4',16);
-    chip('TÁM TAY');
-  }
-  if(si===4){ // mỗi tay một email
-    const P=photo('o11',0,0,1280,864,520);
-    goog(P,440,186,26,{px:.2,py:-.1,pr:.3});goog(P,498,176,26,{px:.2,py:-.1,pr:.3});
-    const tips=[[70,70],[50,230],[60,560],[130,780],[930,310],[1270,610],[900,830],[480,850]];
-    tips.forEach((p,j)=>{const u=(ts-.5-j*.22);if(u<0)return;const k=u/1.3;if(k>1)return;const [x,y]=P.m(p[0],p[1]);
-      env(x+Math.sin(step(t,12)*6+j)*30,y-k*320,.6+.3*k,Math.sin(j+t*3)*.3,1-k*k);});
-    chip('GÕ EMAIL');
-  }
-  if(si===5){ // gửi nhầm cho sếp
-    ctx.drawImage(bgOf('o03'),0,0);
-    const A=panel('o03',250,60,800,420,330,520);
-    goog(A,595,335,45,{px:.2,py:.2,pr:.14});
-    sweat(W/2+250,520,t);
-    const B=panel('d2',420,250,640,360,950,520);
-    const sh=ts>1.0;
-    goog(B,805,420,38,{px:0,py:0,pr:sh?.1:.33});goog(B,958,430,38,{px:0,py:0,pr:sh?.1:.33});
-    const k=Math.min(1,ts/1.0);if(k<1||ts<1.2)env(W/2,300+k*820,.9,Math.sin(ts*14)*.3,1);
-    stamp('GỬI NHẦM!',W/2,920,-.1,ts-1.0);
-    chip('TAY SỐ BA');
-  }
-  if(si===11){ // lương bao nhiêu? mắt đô-la
+  if([2,5,8].includes(si)){ // đầu: bình tĩnh nói dối
     const P=photo('o02',420,0,860,853,380);
-    goog(P,800,530,115,{px:0,py:0,pr:.0});dollar(P,800,530,115);
-    chip('LƯƠNG?');
+    const k=(si-2)/2;
+    goog(P,800,530,60+0*k,{px:0,py:0,pr:.3,brow:1});
+    chip(si===2?'ĐẦU: BÌNH TĨNH':si===5?'ĐẦU: VẪN BÌNH TĨNH':'ĐẦU: RẤT BÌNH TĨNH');
+    if(si===8)sweat(W/2+260,520,t);
   }
-  if(si===13){ // lặng người
-    ctx.save();ctx.filter='grayscale(1)';
+  if([3,6,9].includes(si)){ // tay nói thật — số mắt tăng dần 3→5→8
+    const n=si===3?3:si===6?5:8;
+    const sh=(Math.sin(step(t,12)*13)*6)|0;
+    const P=photo('o11',0,0,1280,864,520+sh);
+    goog(P,440,186,26,{px:0,py:0,pr:.3,blink:blinkAt(t,1)});goog(P,498,176,26,{px:0,py:0,pr:.3,blink:blinkAt(t,1)});
+    for(let j=0;j<n;j++){const o={px:Math.sin(step(t,8)*3+j*1.7)*.6,py:Math.cos(step(t,8)*2+j)*.5,pr:.28,brow:1};goog(P,TIPS[j][0]+(TIPS[j][0]<100?40:TIPS[j][0]>1200?-40:0),TIPS[j][1]+(TIPS[j][1]>800?-40:0),24,o);}
+    outlined('×'+n+' TAY',W/2,330,100,'#FF6B6B',16);
+    chip(si===3?'TAY NÓI THẬT':si===6?'TAY LẠI NÓI THẬT':'TAY NỔI LOẠN');
+    if(si===9)stamp('ĐÒI LƯƠNG!',W/2,1330,-.08,ts-1.2);
+  }
+  if(si===11){ // đầu em thì sao?
     const P=photo('o12',150,200,700,700,380);
-    goog(P,495,490,60,{lid:.6,tilt:-.1,px:0,py:.3,pr:.3});
-    ctx.restore();
-    ctx.save();ctx.globalAlpha=Math.min(1,ts*2);outlined('...',W/2,1250,200,'#fff',18);ctx.restore();
-    chip('LẶNG NGƯỜI');
-  }
-  if(si===14){ // bò về nhà
-    const hop=Math.abs(Math.sin(step(t,12)*7))*18;
-    const P=photo('o05',330+ts*45,0,780,853,360-hop);
-    goog(P,790,192,40,{px:-.4,py:.1,pr:.3,blink:blinkAt(t,2)});
-    chip('VỀ NHÀ BẰNG CÁCH BÒ');
-  }
-    if(si===7){ // ngày đầu đi làm
-    const P=photo('o08',20,0,640,640,420+Math.sin(step(t,12)*5)*10);
-    goog(P,457,184,30,{px:-.5,py:.05,pr:.3,blink:blinkAt(t,1)});
-    chip('NGÀY ĐẦU ĐI LÀM');
-  }
-  if(si===8||si===10||si===15){ // đồng nghiệp con lười
-    const P=photo('s2',450,60,700,700,420);
-    const sl=.42+.12*Math.sin(step(t,12)*1.4);
-    const o={lidCol:'#4A392B',lid:sl,tilt:0,px:Math.sin(step(t,4)*1.2)*.2,py:.25,pr:.34};
-    goog(P,665,280,32,o);goog(P,803,260,32,o);
-    chip('ĐỒNG NGHIỆP LƯỜI');
-    if(si===10)stamp('+1 PHẦN VIỆC',W/2,1300,-.08,ts-1.6);
-    if(si===15&&ts>dur-2.6){ctx.save();ctx.globalAlpha=Math.min(1,(ts-(dur-2.6))*3);ctx.fillStyle='rgba(0,0,0,.55)';ctx.fillRect(0,1080,W,200);outlined('SẾP BẠN CÓ',W/2,1130,70,'#FFE14A',14);outlined('NHƯ VẬY KHÔNG?',W/2,1225,70,'#FFE14A',14);ctx.restore();}
-  }
-  if(si===9){ // tám báo cáo trong một phút
-    const P=photo('o11',150,0,900,864*.9,470);
-    goog(P,440,186,28,{px:.2,py:-.3,pr:.33});goog(P,498,176,28,{px:.2,py:-.3,pr:.33});
-    const n=Math.min(8,Math.floor(ts*3)+1);
-    outlined(n+'/8 BÁO CÁO',W/2,340,84,'#7DFFC4',16);
-    chip('NHANH NHƯ CHỚP');
+    goog(P,495,490,60,{px:0,py:-.2,pr:.38,brow:-1});
+    chip('ĐẦU: ???');
   }
   ctx.restore();
   caption(t);

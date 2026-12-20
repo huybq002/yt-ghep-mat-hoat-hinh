@@ -22,3 +22,12 @@ Lưu ý: CC BY-SA yêu cầu ghi tác giả và chia sẻ tương tự cho bản
 ## Changelog / corrections
 - 2026-12-20: bản đầu.
 - 2026-12-20: bản 2 theo yêu cầu chỉnh truyện: thêm đồng nghiệp con lười, cảnh ngày đầu đi làm, tám báo cáo, cú chốt "mai nhớ làm giùm nhé"; sếp tính việc của chín người.
+
+## Nhật ký chỉnh sửa — v3 (viết lại sau khi nghiên cứu cách viết hài)
+Phản hồi: "cốt truyện chưa hài hước". Áp dụng:
+- **Một trò chơi duy nhất ("game of the scene")**: đầu nói dối bình tĩnh, tay nói thật — nâng dần 3 lần (3 → 5 → 8 mắt trên tay), mỗi lần thêm chi tiết cụ thể ("tay số bảy đang đi chợ", "đòi lương riêng").
+- **Quy tắc ba**: hai lần đầu lập nhịp, lần ba (tám phần lương) phá vỡ.
+- **Câu chốt đảo ngược** ("Đầu thì không cần") rồi dừng ngay, không giải thích, không thẻ kết.
+- Bỏ: email gửi nhầm, thanh VIỆC/LƯƠNG, con lười (lạc đề so với trò chơi chính). Ảnh con lười không còn dùng.
+Nguồn tham khảo kỹ thuật viết hài: Writer's Digest "Comedy Writing Secrets: Triple the Funny"; John Vorhaus (nofilmschool.com); Final Draft "10 sketch writing tips"; hướng dẫn "game of the scene" (hooplaimpro.com, scriptmag.com).
+Giọng: người dẫn (N), sếp chó (D), đầu bạch tuộc (O, giọng nữ), tay (T, giọng nam nhanh). Kịch bản v2 lưu ở kich_ban_v2.txt.

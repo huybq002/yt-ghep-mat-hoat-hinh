@@ -1,1 +1,1 @@
-chọn cốt truyện khác, không giải thích mà tôi muốn nó tạo lên một câu truyện funny
+cốt truyện chưa hài hước cần research kịch bản và điều chỉnh thêm

@@ -1,27 +1,57 @@
 [
  {
-  "chu": "THÔI",
+  "chu": "TAY",
   "bat_dau": 0.1,
-  "ket_thuc": 0.346
+  "ket_thuc": 0.334
  },
  {
-  "chu": "ĐƯỢC",
-  "bat_dau": 0.346,
-  "ket_thuc": 0.591
+  "chu": "SỐ",
+  "bat_dau": 0.334,
+  "ket_thuc": 0.487
  },
  {
-  "chu": "ANH",
-  "bat_dau": 1.333,
-  "ket_thuc": 1.579
+  "chu": "BA",
+  "bat_dau": 0.487,
+  "ket_thuc": 0.616
  },
  {
-  "chu": "ĐƯỢC",
-  "bat_dau": 1.579,
-  "ket_thuc": 1.758
+  "chu": "CHƯA",
+  "bat_dau": 0.616,
+  "ket_thuc": 0.745
  },
  {
-  "chu": "NHẬN",
-  "bat_dau": 1.758,
-  "ket_thuc": 2.126
+  "chu": "DẬY",
+  "bat_dau": 0.745,
+  "ket_thuc": 0.979
+ },
+ {
+  "chu": "TAY",
+  "bat_dau": 1.502,
+  "ket_thuc": 1.719
+ },
+ {
+  "chu": "SỐ",
+  "bat_dau": 1.719,
+  "ket_thuc": 1.889
+ },
+ {
+  "chu": "BẢY",
+  "bat_dau": 1.889,
+  "ket_thuc": 2.066
+ },
+ {
+  "chu": "ĐANG",
+  "bat_dau": 2.066,
+  "ket_thuc": 2.195
+ },
+ {
+  "chu": "ĐI",
+  "bat_dau": 2.195,
+  "ket_thuc": 2.276
+ },
+ {
+  "chu": "CHỢ",
+  "bat_dau": 2.276,
+  "ket_thuc": 2.526
  }
 ]

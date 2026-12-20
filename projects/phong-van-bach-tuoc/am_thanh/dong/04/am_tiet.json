@@ -1,42 +1,32 @@
 [
  {
-  "chu": "Biết",
-  "bat_dau": 0.117,
-  "ket_thuc": 0.29
+  "chu": "Anh",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.463
  },
  {
-  "chu": "chứ",
-  "bat_dau": 0.29,
-  "ket_thuc": 0.512
+  "chu": "có",
+  "bat_dau": 0.463,
+  "ket_thuc": 0.588
  },
  {
-  "chu": "Mỗi",
-  "bat_dau": 1.163,
-  "ket_thuc": 1.308
+  "chu": "hay",
+  "bat_dau": 0.588,
+  "ket_thuc": 0.75
  },
  {
-  "chu": "tay",
-  "bat_dau": 1.308,
-  "ket_thuc": 1.529
+  "chu": "đi",
+  "bat_dau": 0.75,
+  "ket_thuc": 0.887
  },
  {
-  "chu": "gõ",
-  "bat_dau": 1.529,
-  "ket_thuc": 1.702
+  "chu": "trễ",
+  "bat_dau": 0.887,
+  "ket_thuc": 1.137
  },
  {
-  "chu": "một",
-  "bat_dau": 1.702,
-  "ket_thuc": 1.894
- },
- {
-  "chu": "cái",
-  "bat_dau": 1.894,
-  "ket_thuc": 2.087
- },
- {
-  "chu": "email",
-  "bat_dau": 2.087,
-  "ket_thuc": 2.49
+  "chu": "không",
+  "bat_dau": 1.137,
+  "ket_thuc": 1.45
  }
 ]

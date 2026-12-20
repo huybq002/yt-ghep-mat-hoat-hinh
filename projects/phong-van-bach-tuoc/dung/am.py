@@ -20,17 +20,12 @@ def cha_ching(): return np.concatenate([ding(1568)[:int(.18*SR)],ding(2093)])
 d=tim['dong']
 for x in d:
     add(sfx,x['start']-.05,whoosh(.18),.45); add(sfx,x['start'],pop(),.8)
-# email bay ra (cảnh 4)
-for j in range(8): add(sfx,d[4]['start']+.5+j*.22,whoosh(.3),.35); add(sfx,d[4]['start']+.5+j*.22,ding(1400+60*j)[:int(.2*SR)],.25)
 add(sfx,d[0]['start']+.3,boing(),.5)
-add(sfx,d[5]['start']+1.0,thud(),1.0)                     # GỬI NHẦM
-add(sfx,d[5]['start']+.1,whoosh(.9),.4)
-add(sfx,d[6]['start']+1.3,thud(),.9); add(sfx,d[6]['start']+1.3,ding(1046),.5)   # ĐƯỢC NHẬN
-add(sfx,d[11]['start']+.2,cha_ching(),.7)                   # $
-add(sfx,d[12]['start']+1.2,whoosh(.8),.3); add(sfx,d[12]['start']+2.6,pop(),.9); add(sfx,d[10]['start']+1.6,thud(),.9); add(sfx,d[9]['start']+.3,whoosh(.7),.4)
-add(sfx,d[13]['start']+.1,trombone(),.55)                   # lặng người
-for k in range(5): add(sfx,d[14]['start']+.2+k*.3,pop(),.35)
-add(sfx,d[15]['start']+2.0,boing(),.5)  # bò bõm
+for j in (3,6,9): add(sfx,d[j]['start']+.1,boing(),.6)       # tay hoảng
+add(sfx,d[9]['start']+1.2,thud(),.9)                          # ĐÒI LƯƠNG
+add(sfx,d[10]['start']+1.5,thud(),.9); add(sfx,d[10]['start']+1.5,ding(1046),.5)
+add(sfx,d[12]['start']+.5,thud(),1.0)                         # KHÔNG CẦN ĐẦU
+add(sfx,d[12]['start']+1.3,trombone(),.55)
 # nhạc nền marimba vui 104 bpm
 bpm=104;beat=60/bpm;pent=[0,2,4,7,9];root=220.0;pat=[0,2,4,2,3,1,2,4,5,4,2,1,0,2,1,0]
 for i in range(int(T/beat)*2):

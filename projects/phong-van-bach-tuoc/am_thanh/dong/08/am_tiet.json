@@ -1,37 +1,22 @@
 [
  {
-  "chu": "Báo",
-  "bat_dau": 0.1,
-  "ket_thuc": 0.511
+  "chu": "Dạ",
+  "bat_dau": 0.108,
+  "ket_thuc": 0.31
  },
  {
-  "chu": "cáo",
-  "bat_dau": 0.511,
-  "ket_thuc": 0.832
+  "chu": "không",
+  "bat_dau": 0.31,
+  "ket_thuc": 0.54
  },
  {
-  "chu": "này",
-  "bat_dau": 0.832,
-  "ket_thuc": 1.171
+  "chu": "có",
+  "bat_dau": 0.54,
+  "ket_thuc": 0.713
  },
  {
-  "chu": "để",
-  "bat_dau": 1.171,
-  "ket_thuc": 1.475
- },
- {
-  "chu": "tuần",
-  "bat_dau": 1.475,
-  "ket_thuc": 1.85
- },
- {
-  "chu": "sau",
-  "bat_dau": 1.85,
-  "ket_thuc": 2.279
- },
- {
-  "chu": "nhé",
-  "bat_dau": 2.279,
-  "ket_thuc": 2.796
+  "chu": "ạ",
+  "bat_dau": 0.713,
+  "ket_thuc": 0.944
  }
 ]

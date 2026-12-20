@@ -1,42 +1,32 @@
 [
  {
-  "chu": "VẬY",
+  "chu": "ĐƯỢC",
   "bat_dau": 0.1,
-  "ket_thuc": 0.636
- },
- {
-  "chu": "ANH",
-  "bat_dau": 0.636,
-  "ket_thuc": 1.011
- },
- {
-  "chu": "LÀM",
-  "bat_dau": 1.011,
-  "ket_thuc": 1.314
- },
- {
-  "chu": "LUÔN",
-  "bat_dau": 1.314,
-  "ket_thuc": 1.707
- },
- {
-  "chu": "PHẦN",
-  "bat_dau": 1.707,
-  "ket_thuc": 2.207
- },
- {
-  "chu": "CỦA",
-  "bat_dau": 2.207,
-  "ket_thuc": 2.421
+  "ket_thuc": 0.5
  },
  {
   "chu": "TÔI",
-  "bat_dau": 2.421,
-  "ket_thuc": 2.796
+  "bat_dau": 1.337,
+  "ket_thuc": 1.662
  },
  {
-  "chu": "NHÉ",
-  "bat_dau": 2.796,
-  "ket_thuc": 3.296
+  "chu": "NHẬN",
+  "bat_dau": 1.663,
+  "ket_thuc": 1.963
+ },
+ {
+  "chu": "TÁM",
+  "bat_dau": 1.962,
+  "ket_thuc": 2.25
+ },
+ {
+  "chu": "CÁI",
+  "bat_dau": 2.25,
+  "ket_thuc": 2.45
+ },
+ {
+  "chu": "TAY",
+  "bat_dau": 2.45,
+  "ket_thuc": 2.763
  }
 ]

@@ -1,52 +1,42 @@
 [
  {
-  "chu": "Ngày",
+  "chu": "Anh",
   "bat_dau": 0.1,
-  "ket_thuc": 0.336
+  "ket_thuc": 0.387
  },
  {
-  "chu": "đầu",
-  "bat_dau": 0.336,
-  "ket_thuc": 0.51
+  "chu": "có",
+  "bat_dau": 0.388,
+  "ket_thuc": 0.512
  },
  {
-  "chu": "đi",
-  "bat_dau": 0.51,
-  "ket_thuc": 0.664
+  "chu": "gì",
+  "bat_dau": 0.512,
+  "ket_thuc": 0.675
  },
  {
-  "chu": "làm",
-  "bat_dau": 0.664,
-  "ket_thuc": 0.95
+  "chu": "muốn",
+  "bat_dau": 0.675,
+  "ket_thuc": 0.913
  },
  {
-  "chu": "anh",
-  "bat_dau": 1.104,
-  "ket_thuc": 1.329
+  "chu": "nói",
+  "bat_dau": 0.912,
+  "ket_thuc": 1.1
  },
  {
-  "chu": "gặp",
-  "bat_dau": 1.329,
-  "ket_thuc": 1.483
+  "chu": "với",
+  "bat_dau": 1.1,
+  "ket_thuc": 1.225
  },
  {
-  "chu": "đồng",
-  "bat_dau": 1.483,
-  "ket_thuc": 1.657
+  "chu": "tôi",
+  "bat_dau": 1.225,
+  "ket_thuc": 1.438
  },
  {
-  "chu": "nghiệp",
-  "bat_dau": 1.657,
-  "ket_thuc": 1.862
- },
- {
-  "chu": "con",
-  "bat_dau": 1.862,
-  "ket_thuc": 2.026
- },
- {
-  "chu": "lười",
-  "bat_dau": 2.026,
-  "ket_thuc": 2.272
+  "chu": "không",
+  "bat_dau": 1.438,
+  "ket_thuc": 1.75
  }
 ]

@@ -1,47 +1,42 @@
 [
  {
-  "chu": "NGÀY",
-  "bat_dau": 0.1,
-  "ket_thuc": 0.336
- },
- {
-  "chu": "ĐẦU",
-  "bat_dau": 0.336,
-  "ket_thuc": 0.51
- },
- {
-  "chu": "ĐI",
-  "bat_dau": 0.51,
-  "ket_thuc": 0.664
- },
- {
-  "chu": "LÀM",
-  "bat_dau": 0.664,
-  "ket_thuc": 0.95
- },
- {
   "chu": "ANH",
-  "bat_dau": 1.104,
-  "ket_thuc": 1.329
+  "bat_dau": 0.1,
+  "ket_thuc": 0.387
  },
  {
-  "chu": "GẶP",
-  "bat_dau": 1.329,
-  "ket_thuc": 1.483
+  "chu": "CÓ",
+  "bat_dau": 0.388,
+  "ket_thuc": 0.512
  },
  {
-  "chu": "ĐỒNG NGHIỆP",
-  "bat_dau": 1.483,
-  "ket_thuc": 1.862
+  "chu": "GÌ",
+  "bat_dau": 0.512,
+  "ket_thuc": 0.675
  },
  {
-  "chu": "CON",
-  "bat_dau": 1.862,
-  "ket_thuc": 2.026
+  "chu": "MUỐN",
+  "bat_dau": 0.675,
+  "ket_thuc": 0.913
  },
  {
-  "chu": "LƯỜI",
-  "bat_dau": 2.026,
-  "ket_thuc": 2.272
+  "chu": "NÓI",
+  "bat_dau": 0.912,
+  "ket_thuc": 1.1
+ },
+ {
+  "chu": "VỚI",
+  "bat_dau": 1.1,
+  "ket_thuc": 1.225
+ },
+ {
+  "chu": "TÔI",
+  "bat_dau": 1.225,
+  "ket_thuc": 1.438
+ },
+ {
+  "chu": "KHÔNG",
+  "bat_dau": 1.438,
+  "ket_thuc": 1.75
  }
 ]

@@ -1,32 +1,32 @@
 [
  {
-  "chu": "CUỐI",
-  "bat_dau": 0.1,
-  "ket_thuc": 0.295
+  "chu": "THẾ",
+  "bat_dau": 0.108,
+  "ket_thuc": 0.329
  },
  {
-  "chu": "THÁNG",
-  "bat_dau": 0.295,
-  "ket_thuc": 0.612
+  "chu": "ĐẦU",
+  "bat_dau": 0.329,
+  "ket_thuc": 0.569
  },
  {
-  "chu": "BẠCH TUỘC",
-  "bat_dau": 0.735,
-  "ket_thuc": 1.135
+  "chu": "EM",
+  "bat_dau": 0.569,
+  "ket_thuc": 0.771
  },
  {
-  "chu": "ĐI",
-  "bat_dau": 1.135,
-  "ket_thuc": 1.289
+  "chu": "THÌ",
+  "bat_dau": 0.771,
+  "ket_thuc": 0.935
  },
  {
-  "chu": "HỎI",
-  "bat_dau": 1.289,
-  "ket_thuc": 1.463
+  "chu": "SAO",
+  "bat_dau": 0.935,
+  "ket_thuc": 1.156
  },
  {
-  "chu": "LƯƠNG",
-  "bat_dau": 1.463,
-  "ket_thuc": 1.739
+  "chu": "Ạ",
+  "bat_dau": 1.156,
+  "ket_thuc": 1.377
  }
 ]

@@ -1,6 +1,6 @@
 import subprocess,json,sys,os,ssl,runpy
 D=os.path.dirname(os.path.abspath(__file__))+'/..'
-VOI={'N':('vi-VN-NamMinhNeural','+22%'),'D':('vi-VN-NamMinhNeural','+12%'),'O':('vi-VN-HoaiMyNeural','+30%'),'L':('vi-VN-NamMinhNeural','-30%')}
+VOI={'T':('vi-VN-NamMinhNeural','+55%'),'N':('vi-VN-NamMinhNeural','+22%'),'D':('vi-VN-NamMinhNeural','+0%'),'O':('vi-VN-HoaiMyNeural','+30%'),'L':('vi-VN-NamMinhNeural','-30%')}
 dong=[l.rstrip('\n').split('|',1) for l in open(D+'/kich_ban.txt',encoding='utf8') if l.strip()]
 res=[]
 for i,(sp,txt) in enumerate(dong):

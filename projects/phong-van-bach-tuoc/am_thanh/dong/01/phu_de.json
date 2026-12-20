@@ -2,21 +2,26 @@
  {
   "chu": "ANH",
   "bat_dau": 0.1,
-  "ket_thuc": 0.379
+  "ket_thuc": 0.387
  },
  {
   "chu": "CÓ",
-  "bat_dau": 0.379,
-  "ket_thuc": 0.491
+  "bat_dau": 0.388,
+  "ket_thuc": 0.525
  },
  {
-  "chu": "KỸ NĂNG",
-  "bat_dau": 0.491,
-  "ket_thuc": 0.848
+  "chu": "SỢ",
+  "bat_dau": 0.525,
+  "ket_thuc": 0.8
  },
  {
-  "chu": "GÌ",
-  "bat_dau": 0.848,
-  "ket_thuc": 1.104
+  "chu": "ÁP LỰC",
+  "bat_dau": 0.8,
+  "ket_thuc": 1.188
+ },
+ {
+  "chu": "KHÔNG",
+  "bat_dau": 1.188,
+  "ket_thuc": 1.488
  }
 ]

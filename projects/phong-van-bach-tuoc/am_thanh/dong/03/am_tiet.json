@@ -1,42 +1,32 @@
 [
  {
-  "chu": "Tuyệt",
+  "chu": "Có",
   "bat_dau": 0.1,
-  "ket_thuc": 0.346
+  "ket_thuc": 0.358
  },
  {
-  "chu": "vời",
-  "bat_dau": 0.346,
-  "ket_thuc": 0.636
+  "chu": "Em",
+  "bat_dau": 0.881,
+  "ket_thuc": 1.058
  },
  {
-  "chu": "Anh",
-  "bat_dau": 1.378,
-  "ket_thuc": 1.624
+  "chu": "sợ",
+  "bat_dau": 1.058,
+  "ket_thuc": 1.244
  },
  {
-  "chu": "biết",
-  "bat_dau": 1.624,
-  "ket_thuc": 1.813
+  "chu": "lắm",
+  "bat_dau": 1.244,
+  "ket_thuc": 1.453
  },
  {
-  "chu": "gõ",
-  "bat_dau": 1.813,
-  "ket_thuc": 1.992
+  "chu": "Cứu",
+  "bat_dau": 1.994,
+  "ket_thuc": 2.163
  },
  {
-  "chu": "máy",
-  "bat_dau": 1.992,
-  "ket_thuc": 2.159
- },
- {
-  "chu": "tính",
-  "bat_dau": 2.159,
-  "ket_thuc": 2.371
- },
- {
-  "chu": "không",
-  "bat_dau": 2.371,
-  "ket_thuc": 2.65
+  "chu": "em",
+  "bat_dau": 2.163,
+  "ket_thuc": 2.365
  }
 ]

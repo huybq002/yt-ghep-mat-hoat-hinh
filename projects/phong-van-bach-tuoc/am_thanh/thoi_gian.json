@@ -3,131 +3,107 @@
   {
    "i": 0,
    "sp": "N",
-   "txt": "Hôm_nay, bạch_tuộc đi phỏng_vấn xin việc.",
+   "txt": "Bạch_tuộc đi phỏng_vấn. Đầu thì nghiêm_túc. Tay thì không.",
    "start": 0.25,
-   "end": 2.445,
+   "end": 4.609,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/00/giong_doc.mp3"
   },
   {
    "i": 1,
    "sp": "D",
-   "txt": "Anh có kỹ_năng gì?",
-   "start": 2.725,
-   "end": 4.029,
+   "txt": "Anh có sợ áp_lực không?",
+   "start": 4.889,
+   "end": 6.577,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/01/giong_doc.mp3"
   },
   {
    "i": 2,
    "sp": "O",
-   "txt": "Tôi làm được tám việc cùng một lúc!",
-   "start": 4.309,
-   "end": 5.972,
+   "txt": "Dạ không ạ!",
+   "start": 6.857,
+   "end": 7.77,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/02/giong_doc.mp3"
   },
   {
    "i": 3,
-   "sp": "D",
-   "txt": "Tuyệt_vời. Anh biết gõ máy_tính không?",
-   "start": 6.252,
-   "end": 9.102,
+   "sp": "T",
+   "txt": "Có! Em sợ lắm! Cứu em!",
+   "start": 8.05,
+   "end": 10.615,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/03/giong_doc.mp3"
   },
   {
    "i": 4,
-   "sp": "O",
-   "txt": "Biết chứ! Mỗi tay gõ một cái email!",
-   "start": 9.382,
-   "end": 12.072,
+   "sp": "D",
+   "txt": "Anh có hay đi trễ không?",
+   "start": 10.895,
+   "end": 12.545,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/04/giong_doc.mp3"
   },
   {
    "i": 5,
-   "sp": "N",
-   "txt": "Tay số ba gửi nhầm cho sếp.",
-   "start": 12.352,
-   "end": 14.086,
+   "sp": "O",
+   "txt": "Dạ không bao_giờ ạ!",
+   "start": 12.825,
+   "end": 14.181,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/05/giong_doc.mp3"
   },
   {
    "i": 6,
-   "sp": "D",
-   "txt": "Thôi được. Anh được nhận.",
-   "start": 14.366,
-   "end": 16.692,
+   "sp": "T",
+   "txt": "Tay số ba chưa dậy! Tay số bảy đang đi chợ!",
+   "start": 14.461,
+   "end": 17.187,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/06/giong_doc.mp3"
   },
   {
    "i": 7,
-   "sp": "N",
-   "txt": "Ngày đầu đi làm, anh gặp đồng_nghiệp con lười.",
-   "start": 16.972,
-   "end": 19.444,
+   "sp": "D",
+   "txt": "Anh có gì muốn nói với tôi không?",
+   "start": 17.467,
+   "end": 19.417,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/07/giong_doc.mp3"
   },
   {
    "i": 8,
-   "sp": "L",
-   "txt": "Báo_cáo này... để tuần sau... nhé...",
-   "start": 19.724,
-   "end": 22.72,
+   "sp": "O",
+   "txt": "Dạ không có ạ!",
+   "start": 19.697,
+   "end": 20.841,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/08/giong_doc.mp3"
   },
   {
    "i": 9,
-   "sp": "O",
-   "txt": "Tuần sau á? Tôi làm xong tám cái báo_cáo trong một phút!",
-   "start": 23.0,
-   "end": 26.373,
+   "sp": "T",
+   "txt": "Tụi em đòi lương riêng! Tám phần!",
+   "start": 21.121,
+   "end": 23.185,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/09/giong_doc.mp3"
   },
   {
    "i": 10,
-   "sp": "L",
-   "txt": "Vậy... anh làm luôn... phần của tôi... nhé...",
-   "start": 26.653,
-   "end": 30.149,
+   "sp": "D",
+   "txt": "Được. Tôi nhận tám cái tay.",
+   "start": 23.465,
+   "end": 26.428,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/10/giong_doc.mp3"
   },
   {
    "i": 11,
-   "sp": "N",
-   "txt": "Cuối tháng, bạch_tuộc đi hỏi lương.",
-   "start": 30.429,
-   "end": 32.368,
+   "sp": "O",
+   "txt": "Thế... đầu em thì sao ạ?",
+   "start": 27.158,
+   "end": 28.735,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/11/giong_doc.mp3"
   },
   {
    "i": 12,
    "sp": "D",
-   "txt": "Anh làm việc của chín người. Lương thì của một người.",
-   "start": 32.648,
-   "end": 36.123,
+   "txt": "Đầu thì không cần.",
+   "start": 29.865,
+   "end": 31.327,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/12/giong_doc.mp3"
-  },
-  {
-   "i": 13,
-   "sp": "O",
-   "txt": "...",
-   "sil": true,
-   "start": 36.403,
-   "end": 37.503
-  },
-  {
-   "i": 14,
-   "sp": "N",
-   "txt": "Bạch_tuộc quyết_định bò về nhà.",
-   "start": 37.753,
-   "end": 39.395,
-   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/14/giong_doc.mp3"
-  },
-  {
-   "i": 15,
-   "sp": "L",
-   "txt": "Mai... nhớ... làm giùm... nhé...",
-   "start": 39.675,
-   "end": 42.707,
-   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/15/giong_doc.mp3"
   }
  ],
- "tong": 45.19
+ "tong": 33.81
 }

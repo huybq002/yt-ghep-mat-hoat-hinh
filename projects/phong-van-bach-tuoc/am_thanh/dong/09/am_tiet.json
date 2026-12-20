@@ -1,67 +1,37 @@
 [
  {
-  "chu": "Tuần",
-  "bat_dau": 0.117,
-  "ket_thuc": 0.29
+  "chu": "Tụi",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.285
  },
  {
-  "chu": "sau",
-  "bat_dau": 0.29,
-  "ket_thuc": 0.54
+  "chu": "em",
+  "bat_dau": 0.285,
+  "ket_thuc": 0.447
  },
  {
-  "chu": "á",
-  "bat_dau": 0.54,
-  "ket_thuc": 0.771
+  "chu": "đòi",
+  "bat_dau": 0.447,
+  "ket_thuc": 0.568
  },
  {
-  "chu": "Tôi",
-  "bat_dau": 1.433,
-  "ket_thuc": 1.519
+  "chu": "lương",
+  "bat_dau": 0.568,
+  "ket_thuc": 0.745
  },
  {
-  "chu": "làm",
-  "bat_dau": 1.519,
-  "ket_thuc": 1.712
+  "chu": "riêng",
+  "bat_dau": 0.745,
+  "ket_thuc": 0.947
  },
  {
-  "chu": "xong",
-  "bat_dau": 1.712,
-  "ket_thuc": 1.913
+  "chu": "Tám",
+  "bat_dau": 1.469,
+  "ket_thuc": 1.655
  },
  {
-  "chu": "tám",
-  "bat_dau": 1.913,
-  "ket_thuc": 2.115
- },
- {
-  "chu": "cái",
-  "bat_dau": 2.115,
-  "ket_thuc": 2.298
- },
- {
-  "chu": "báo",
-  "bat_dau": 2.298,
-  "ket_thuc": 2.452
- },
- {
-  "chu": "cáo",
-  "bat_dau": 2.452,
-  "ket_thuc": 2.683
- },
- {
-  "chu": "trong",
-  "bat_dau": 2.683,
-  "ket_thuc": 2.856
- },
- {
-  "chu": "một",
-  "bat_dau": 2.856,
-  "ket_thuc": 2.981
- },
- {
-  "chu": "phút",
-  "bat_dau": 2.981,
-  "ket_thuc": 3.173
+  "chu": "phần",
+  "bat_dau": 1.655,
+  "ket_thuc": 1.864
  }
 ]
