@@ -1,0 +1,62 @@
+[
+ {
+  "chu": "EM",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.475
+ },
+ {
+  "chu": "TỰ",
+  "bat_dau": 0.475,
+  "ket_thuc": 0.868
+ },
+ {
+  "chu": "CHẤM",
+  "bat_dau": 0.868,
+  "ket_thuc": 1.35
+ },
+ {
+  "chu": "NĂM",
+  "bat_dau": 1.35,
+  "ket_thuc": 1.832
+ },
+ {
+  "chu": "SAO",
+  "bat_dau": 1.832,
+  "ket_thuc": 2.314
+ },
+ {
+  "chu": "RỒI",
+  "bat_dau": 2.314,
+  "ket_thuc": 2.779
+ },
+ {
+  "chu": "GÓP",
+  "bat_dau": 3.996,
+  "ket_thuc": 4.55
+ },
+ {
+  "chu": "Ý",
+  "bat_dau": 4.55,
+  "ket_thuc": 4.889
+ },
+ {
+  "chu": "GỬI",
+  "bat_dau": 4.889,
+  "ket_thuc": 5.318
+ },
+ {
+  "chu": "EM",
+  "bat_dau": 5.318,
+  "ket_thuc": 5.639
+ },
+ {
+  "chu": "TUẦN",
+  "bat_dau": 5.639,
+  "ket_thuc": 6.032
+ },
+ {
+  "chu": "SAU",
+  "bat_dau": 6.032,
+  "ket_thuc": 6.568
+ }
+]

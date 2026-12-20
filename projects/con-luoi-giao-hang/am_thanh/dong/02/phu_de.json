@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "EM",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.439
+ },
+ {
+  "chu": "ĐANG",
+  "bat_dau": 0.439,
+  "ket_thuc": 0.85
+ },
+ {
+  "chu": "RA",
+  "bat_dau": 0.85,
+  "ket_thuc": 1.189
+ },
+ {
+  "chu": "KHỎI",
+  "bat_dau": 1.189,
+  "ket_thuc": 1.725
+ },
+ {
+  "chu": "GIƯỜNG",
+  "bat_dau": 1.725,
+  "ket_thuc": 2.296
+ }
+]

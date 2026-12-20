@@ -1,0 +1,62 @@
+[
+ {
+  "chu": "Em",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.475
+ },
+ {
+  "chu": "tự",
+  "bat_dau": 0.475,
+  "ket_thuc": 0.868
+ },
+ {
+  "chu": "chấm",
+  "bat_dau": 0.868,
+  "ket_thuc": 1.35
+ },
+ {
+  "chu": "năm",
+  "bat_dau": 1.35,
+  "ket_thuc": 1.832
+ },
+ {
+  "chu": "sao",
+  "bat_dau": 1.832,
+  "ket_thuc": 2.314
+ },
+ {
+  "chu": "rồi",
+  "bat_dau": 2.314,
+  "ket_thuc": 2.779
+ },
+ {
+  "chu": "Góp",
+  "bat_dau": 3.996,
+  "ket_thuc": 4.55
+ },
+ {
+  "chu": "ý",
+  "bat_dau": 4.55,
+  "ket_thuc": 4.889
+ },
+ {
+  "chu": "gửi",
+  "bat_dau": 4.889,
+  "ket_thuc": 5.318
+ },
+ {
+  "chu": "em",
+  "bat_dau": 5.318,
+  "ket_thuc": 5.639
+ },
+ {
+  "chu": "tuần",
+  "bat_dau": 5.639,
+  "ket_thuc": 6.032
+ },
+ {
+  "chu": "sau",
+  "bat_dau": 6.032,
+  "ket_thuc": 6.568
+ }
+]

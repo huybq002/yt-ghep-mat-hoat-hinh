@@ -1,0 +1,37 @@
+[
+ {
+  "chu": "EM",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.511
+ },
+ {
+  "chu": "TỚI",
+  "bat_dau": 0.511,
+  "ket_thuc": 0.904
+ },
+ {
+  "chu": "RỒI",
+  "bat_dau": 0.904,
+  "ket_thuc": 1.421
+ },
+ {
+  "chu": "ANH",
+  "bat_dau": 2.639,
+  "ket_thuc": 2.996
+ },
+ {
+  "chu": "MỞ",
+  "bat_dau": 2.996,
+  "ket_thuc": 3.425
+ },
+ {
+  "chu": "CỬA",
+  "bat_dau": 3.425,
+  "ket_thuc": 3.961
+ },
+ {
+  "chu": "ĐI",
+  "bat_dau": 3.961,
+  "ket_thuc": 4.407
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "chu": "Con",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.407
+ },
+ {
+  "chu": "lười",
+  "bat_dau": 0.407,
+  "ket_thuc": 0.592
+ },
+ {
+  "chu": "đi",
+  "bat_dau": 0.592,
+  "ket_thuc": 0.735
+ },
+ {
+  "chu": "giao",
+  "bat_dau": 0.735,
+  "ket_thuc": 0.909
+ },
+ {
+  "chu": "đồ",
+  "bat_dau": 0.909,
+  "ket_thuc": 1.084
+ },
+ {
+  "chu": "ăn",
+  "bat_dau": 1.084,
+  "ket_thuc": 1.319
+ },
+ {
+  "chu": "Khách",
+  "bat_dau": 1.997,
+  "ket_thuc": 2.212
+ },
+ {
+  "chu": "đặt",
+  "bat_dau": 2.212,
+  "ket_thuc": 2.396
+ },
+ {
+  "chu": "lúc",
+  "bat_dau": 2.396,
+  "ket_thuc": 2.55
+ },
+ {
+  "chu": "sáu",
+  "bat_dau": 2.55,
+  "ket_thuc": 2.827
+ },
+ {
+  "chu": "giờ",
+  "bat_dau": 2.827,
+  "ket_thuc": 2.97
+ },
+ {
+  "chu": "sáng",
+  "bat_dau": 2.97,
+  "ket_thuc": 3.318
+ }
+]

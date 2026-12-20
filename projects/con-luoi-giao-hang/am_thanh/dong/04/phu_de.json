@@ -1,0 +1,22 @@
+[
+ {
+  "chu": "EM",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.493
+ },
+ {
+  "chu": "ĐANG",
+  "bat_dau": 0.493,
+  "ket_thuc": 0.904
+ },
+ {
+  "chu": "MANG",
+  "bat_dau": 0.904,
+  "ket_thuc": 1.386
+ },
+ {
+  "chu": "TẤT",
+  "bat_dau": 1.386,
+  "ket_thuc": 1.85
+ }
+]

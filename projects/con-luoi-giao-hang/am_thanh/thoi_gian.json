@@ -1,0 +1,77 @@
+{
+ "dong": [
+  {
+   "i": 0,
+   "sp": "N",
+   "txt": "Con_lười đi giao đồ_ăn. Khách đặt lúc sáu giờ sáng.",
+   "start": 0.25,
+   "end": 3.768,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/00/giong_doc.mp3"
+  },
+  {
+   "i": 1,
+   "sp": "D",
+   "txt": "Đồ_ăn của tôi đâu?",
+   "start": 4.048,
+   "end": 5.511,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/01/giong_doc.mp3"
+  },
+  {
+   "i": 2,
+   "sp": "L",
+   "txt": "Em... đang... ra khỏi... giường...",
+   "start": 5.791,
+   "end": 8.287,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/02/giong_doc.mp3"
+  },
+  {
+   "i": 3,
+   "sp": "D",
+   "txt": "Mười hai giờ trưa rồi!",
+   "start": 8.567,
+   "end": 10.254,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/03/giong_doc.mp3"
+  },
+  {
+   "i": 4,
+   "sp": "L",
+   "txt": "Em... đang... mang... tất...",
+   "start": 10.534,
+   "end": 12.584,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/04/giong_doc.mp3"
+  },
+  {
+   "i": 5,
+   "sp": "D",
+   "txt": "Sáu giờ tối rồi!",
+   "start": 12.864,
+   "end": 14.264,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/05/giong_doc.mp3"
+  },
+  {
+   "i": 6,
+   "sp": "L",
+   "txt": "Em... tới... rồi... Anh... mở cửa... đi...",
+   "start": 14.544,
+   "end": 19.151,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/06/giong_doc.mp3"
+  },
+  {
+   "i": 7,
+   "sp": "D",
+   "txt": "Cháo nguội ngắt! Tôi chấm một sao!",
+   "start": 19.431,
+   "end": 22.481,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/07/giong_doc.mp3"
+  },
+  {
+   "i": 8,
+   "sp": "L",
+   "txt": "Em... tự chấm... năm sao... rồi... Góp ý... gửi em... tuần sau...",
+   "start": 23.261,
+   "end": 30.029,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/con-luoi-giao-hang/dung/../am_thanh/dong/08/giong_doc.mp3"
+  }
+ ],
+ "tong": 32.51
+}

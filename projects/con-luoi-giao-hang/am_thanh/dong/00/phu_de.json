@@ -1,0 +1,52 @@
+[
+ {
+  "chu": "CON LƯỜI",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.592
+ },
+ {
+  "chu": "ĐI",
+  "bat_dau": 0.592,
+  "ket_thuc": 0.735
+ },
+ {
+  "chu": "GIAO",
+  "bat_dau": 0.735,
+  "ket_thuc": 0.909
+ },
+ {
+  "chu": "ĐỒ ĂN",
+  "bat_dau": 0.909,
+  "ket_thuc": 1.319
+ },
+ {
+  "chu": "KHÁCH",
+  "bat_dau": 1.997,
+  "ket_thuc": 2.212
+ },
+ {
+  "chu": "ĐẶT",
+  "bat_dau": 2.212,
+  "ket_thuc": 2.396
+ },
+ {
+  "chu": "LÚC",
+  "bat_dau": 2.396,
+  "ket_thuc": 2.55
+ },
+ {
+  "chu": "SÁU",
+  "bat_dau": 2.55,
+  "ket_thuc": 2.827
+ },
+ {
+  "chu": "GIỜ",
+  "bat_dau": 2.827,
+  "ket_thuc": 2.97
+ },
+ {
+  "chu": "SÁNG",
+  "bat_dau": 2.97,
+  "ket_thuc": 3.318
+ }
+]

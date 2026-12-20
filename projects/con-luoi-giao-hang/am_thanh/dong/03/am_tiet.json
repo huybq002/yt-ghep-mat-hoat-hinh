@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "Mười",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.525
+ },
+ {
+  "chu": "hai",
+  "bat_dau": 0.525,
+  "ket_thuc": 0.762
+ },
+ {
+  "chu": "giờ",
+  "bat_dau": 0.762,
+  "ket_thuc": 0.962
+ },
+ {
+  "chu": "trưa",
+  "bat_dau": 0.963,
+  "ket_thuc": 1.2
+ },
+ {
+  "chu": "rồi",
+  "bat_dau": 1.2,
+  "ket_thuc": 1.487
+ }
+]

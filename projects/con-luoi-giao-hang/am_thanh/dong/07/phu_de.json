@@ -1,0 +1,37 @@
+[
+ {
+  "chu": "CHÁO",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.375
+ },
+ {
+  "chu": "NGUỘI",
+  "bat_dau": 0.375,
+  "ket_thuc": 0.675
+ },
+ {
+  "chu": "NGẮT",
+  "bat_dau": 0.675,
+  "ket_thuc": 0.938
+ },
+ {
+  "chu": "TÔI",
+  "bat_dau": 1.775,
+  "ket_thuc": 2.05
+ },
+ {
+  "chu": "CHẤM",
+  "bat_dau": 2.05,
+  "ket_thuc": 2.337
+ },
+ {
+  "chu": "MỘT",
+  "bat_dau": 2.337,
+  "ket_thuc": 2.475
+ },
+ {
+  "chu": "SAO",
+  "bat_dau": 2.475,
+  "ket_thuc": 2.85
+ }
+]

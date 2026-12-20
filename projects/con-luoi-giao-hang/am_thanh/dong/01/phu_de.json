@@ -1,0 +1,22 @@
+[
+ {
+  "chu": "ĐỒ ĂN",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.65
+ },
+ {
+  "chu": "CỦA",
+  "bat_dau": 0.65,
+  "ket_thuc": 0.788
+ },
+ {
+  "chu": "TÔI",
+  "bat_dau": 0.787,
+  "ket_thuc": 0.988
+ },
+ {
+  "chu": "ĐÂU",
+  "bat_dau": 0.988,
+  "ket_thuc": 1.263
+ }
+]
