@@ -4,7 +4,8 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
   const b0=await chromium.launch();const p=await b0.newPage({viewport:{width:1080,height:1920}});
   p.on('pageerror',e=>console.error('PAGEERR',e.message));p.on('console',m=>{if(m.type()==='error')console.error('CONSOLE',m.text())});
   await p.goto('file://'+dir+'/render.html');
-  await p.evaluate(async cap=>{await window.__init(cap)},JSON.parse(fs.readFileSync(dir+'/../am_thanh/phu_de.json','utf8')));
+  const imgs={};for(const k of ['o02','o03','o05','o08','o11','o12','d2'])imgs[k]='data:image/jpeg;base64,'+fs.readFileSync(dir+'/../anh/'+k+'.jpg').toString('base64');
+  await p.evaluate(async ([cap,im])=>{await window.__init(cap,im)},[JSON.parse(fs.readFileSync(dir+'/../am_thanh/phu_de.json','utf8')),imgs]);
   const out=dir+'/khung';fs.mkdirSync(out,{recursive:true});
   const frames=(mode==='thu'||mode==='ds')?a.split(',').map(Number):Array.from({length:Number(a)},(_,i)=>i);
   for(const f of frames){
