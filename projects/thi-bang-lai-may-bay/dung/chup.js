@@ -4,7 +4,7 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
   const b0=await chromium.launch();const p=await b0.newPage({viewport:{width:1080,height:1920}});
   p.on('pageerror',e=>console.error('PAGEERR',e.message));p.on('console',m=>{if(m.type()==='error')console.error('CONSOLE',m.text())});
   await p.goto('file://'+dir+'/render.html');
-  const imgs={};for(const k of ['peng','owl'])imgs[k]='data:image/jpeg;base64,'+fs.readFileSync(dir+'/../anh/'+k+'.jpg').toString('base64');
+  const imgs={};for(const k of ['peng','owl'])imgs[k]='data:image/png;base64,'+fs.readFileSync(dir+'/../anh/'+k+'.png').toString('base64');
   const tim=JSON.parse(fs.readFileSync(dir+'/../am_thanh/thoi_gian.json','utf8'));
   await p.evaluate(async ([cap,im,tm])=>{await window.__init(cap,im,tm)},[JSON.parse(fs.readFileSync(dir+'/../am_thanh/phu_de.json','utf8')),imgs,tim]);
   const out=dir+'/khung';fs.mkdirSync(out,{recursive:true});

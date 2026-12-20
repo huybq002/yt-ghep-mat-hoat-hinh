@@ -13,3 +13,6 @@ Truyện hài **sáng tác**, không chứa khẳng định thực tế (chim c�
 | peng.jpg | Aptenodytes patagonicus.jpg | Pismire (theo API; kiểm tra lại trên trang) / CC BY-SA 3.0 |
 | owl.jpg | Cape Eagle Owl R1 1328.jpg | xem trang tập tin / CC BY-SA 4.0 |
 Giọng: N (HoaiMy +12%), O giám khảo (NamMinh -8%), P cánh cụt (NamMinh +32%) — giọng tổng hợp AI. Âm thanh tạo bằng code.
+
+## Cắt nền (bản v2)
+Ảnh động vật được tách nền bằng rembg (mô hình BiRefNet-general, chạy cục bộ) → `anh/peng.png`, `anh/owl.png`; ảnh gốc `.jpg` vẫn giữ. Nhân vật được dán lên nền vẽ bằng code (còi báo động, bầu trời, băng, bảng điểm) với viền trắng kiểu hình dán. Ảnh gốc của mỗi nhân vật vẫn là ảnh trên Wikimedia Commons, giấy phép như bảng trên.
