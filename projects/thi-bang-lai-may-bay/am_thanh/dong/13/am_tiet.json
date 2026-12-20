@@ -1,0 +1,57 @@
+[
+ {
+  "chu": "Tôi",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.375
+ },
+ {
+  "chu": "đã",
+  "bat_dau": 0.375,
+  "ket_thuc": 0.498
+ },
+ {
+  "chu": "nói",
+  "bat_dau": 0.498,
+  "ket_thuc": 0.668
+ },
+ {
+  "chu": "rồi",
+  "bat_dau": 0.668,
+  "ket_thuc": 0.895
+ },
+ {
+  "chu": "Hạ",
+  "bat_dau": 1.518,
+  "ket_thuc": 1.698
+ },
+ {
+  "chu": "cánh",
+  "bat_dau": 1.698,
+  "ket_thuc": 1.915
+ },
+ {
+  "chu": "là",
+  "bat_dau": 1.916,
+  "ket_thuc": 2.029
+ },
+ {
+  "chu": "sở",
+  "bat_dau": 2.029,
+  "ket_thuc": 2.209
+ },
+ {
+  "chu": "trường",
+  "bat_dau": 2.209,
+  "ket_thuc": 2.427
+ },
+ {
+  "chu": "của",
+  "bat_dau": 2.427,
+  "ket_thuc": 2.531
+ },
+ {
+  "chu": "tôi",
+  "bat_dau": 2.531,
+  "ket_thuc": 2.787
+ }
+]

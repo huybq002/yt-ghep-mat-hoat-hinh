@@ -1,0 +1,42 @@
+[
+ {
+  "chu": "Đồng",
+  "bat_dau": 0.117,
+  "ket_thuc": 0.329
+ },
+ {
+  "chu": "nghiệp",
+  "bat_dau": 0.329,
+  "ket_thuc": 0.552
+ },
+ {
+  "chu": "đẩy",
+  "bat_dau": 0.552,
+  "ket_thuc": 0.764
+ },
+ {
+  "chu": "mạnh",
+  "bat_dau": 0.764,
+  "ket_thuc": 1.077
+ },
+ {
+  "chu": "Hai",
+  "bat_dau": 1.819,
+  "ket_thuc": 1.998
+ },
+ {
+  "chu": "con",
+  "bat_dau": 1.998,
+  "ket_thuc": 2.277
+ },
+ {
+  "chu": "cùng",
+  "bat_dau": 2.277,
+  "ket_thuc": 2.489
+ },
+ {
+  "chu": "ngã",
+  "bat_dau": 2.489,
+  "ket_thuc": 2.812
+ }
+]

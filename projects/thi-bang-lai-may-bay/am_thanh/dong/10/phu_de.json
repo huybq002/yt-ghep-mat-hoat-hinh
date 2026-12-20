@@ -1,0 +1,37 @@
+[
+ {
+  "chu": "ĐỒNG NGHIỆP",
+  "bat_dau": 0.117,
+  "ket_thuc": 0.552
+ },
+ {
+  "chu": "ĐẨY",
+  "bat_dau": 0.552,
+  "ket_thuc": 0.764
+ },
+ {
+  "chu": "MẠNH",
+  "bat_dau": 0.764,
+  "ket_thuc": 1.077
+ },
+ {
+  "chu": "HAI",
+  "bat_dau": 1.819,
+  "ket_thuc": 1.998
+ },
+ {
+  "chu": "CON",
+  "bat_dau": 1.998,
+  "ket_thuc": 2.277
+ },
+ {
+  "chu": "CÙNG",
+  "bat_dau": 2.277,
+  "ket_thuc": 2.489
+ },
+ {
+  "chu": "NGÃ",
+  "bat_dau": 2.489,
+  "ket_thuc": 2.812
+ }
+]

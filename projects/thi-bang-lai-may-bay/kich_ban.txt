@@ -1,0 +1,14 @@
+N|Cảnh_báo! Chim cánh_cụt này vừa xin bằng phi_công!
+O|Anh nói anh biết bay?
+P|Biết chứ! Tôi có cánh!
+O|Cất cánh thử đi.
+N|Chim cánh_cụt chạy hai trăm mét. Rồi ngã sấp mặt.
+P|Gió hôm nay yếu quá!
+O|Lần hai. Nhảy từ vách đá.
+N|Chim cánh_cụt nhảy. Rơi đúng như lý_thuyết.
+P|Tôi đang bay xuống! Bay xuống cũng là bay!
+O|Lần ba. Cho anh một cú đẩy.
+N|Đồng_nghiệp đẩy mạnh. Hai con cùng ngã.
+O|Cất cánh: không điểm. Bay: không điểm. Hạ cánh: mười điểm. Vì anh chưa từng cất cánh.
+O|Anh đậu!
+P|Tôi đã nói rồi. Hạ cánh là sở_trường của tôi.

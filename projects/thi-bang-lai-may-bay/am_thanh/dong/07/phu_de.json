@@ -1,0 +1,37 @@
+[
+ {
+  "chu": "CHIM",
+  "bat_dau": 0.117,
+  "ket_thuc": 0.318
+ },
+ {
+  "chu": "CÁNH CỤT",
+  "bat_dau": 0.318,
+  "ket_thuc": 0.798
+ },
+ {
+  "chu": "NHẢY",
+  "bat_dau": 0.798,
+  "ket_thuc": 1.144
+ },
+ {
+  "chu": "RƠI",
+  "bat_dau": 1.92,
+  "ket_thuc": 2.076
+ },
+ {
+  "chu": "ĐÚNG",
+  "bat_dau": 2.076,
+  "ket_thuc": 2.299
+ },
+ {
+  "chu": "NHƯ",
+  "bat_dau": 2.299,
+  "ket_thuc": 2.511
+ },
+ {
+  "chu": "LÝ THUYẾT",
+  "bat_dau": 2.511,
+  "ket_thuc": 2.98
+ }
+]

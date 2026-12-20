@@ -1,0 +1,57 @@
+[
+ {
+  "chu": "Cảnh",
+  "bat_dau": 0.128,
+  "ket_thuc": 0.318
+ },
+ {
+  "chu": "báo",
+  "bat_dau": 0.318,
+  "ket_thuc": 0.608
+ },
+ {
+  "chu": "Chim",
+  "bat_dau": 1.373,
+  "ket_thuc": 1.551
+ },
+ {
+  "chu": "cánh",
+  "bat_dau": 1.551,
+  "ket_thuc": 1.763
+ },
+ {
+  "chu": "cụt",
+  "bat_dau": 1.763,
+  "ket_thuc": 1.942
+ },
+ {
+  "chu": "này",
+  "bat_dau": 1.942,
+  "ket_thuc": 2.165
+ },
+ {
+  "chu": "vừa",
+  "bat_dau": 2.165,
+  "ket_thuc": 2.366
+ },
+ {
+  "chu": "xin",
+  "bat_dau": 2.366,
+  "ket_thuc": 2.6
+ },
+ {
+  "chu": "bằng",
+  "bat_dau": 2.6,
+  "ket_thuc": 2.812
+ },
+ {
+  "chu": "phi",
+  "bat_dau": 2.812,
+  "ket_thuc": 2.991
+ },
+ {
+  "chu": "công",
+  "bat_dau": 2.991,
+  "ket_thuc": 3.281
+ }
+]

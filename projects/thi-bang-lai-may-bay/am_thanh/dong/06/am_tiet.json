@@ -1,0 +1,32 @@
+[
+ {
+  "chu": "Lần",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.508
+ },
+ {
+  "chu": "hai",
+  "bat_dau": 0.508,
+  "ket_thuc": 0.915
+ },
+ {
+  "chu": "Nhảy",
+  "bat_dau": 1.83,
+  "ket_thuc": 2.197
+ },
+ {
+  "chu": "từ",
+  "bat_dau": 2.197,
+  "ket_thuc": 2.468
+ },
+ {
+  "chu": "vách",
+  "bat_dau": 2.468,
+  "ket_thuc": 2.699
+ },
+ {
+  "chu": "đá",
+  "bat_dau": 2.699,
+  "ket_thuc": 3.107
+ }
+]

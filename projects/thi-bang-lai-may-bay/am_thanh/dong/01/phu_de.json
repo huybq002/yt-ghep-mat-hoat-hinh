@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "ANH",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.412
+ },
+ {
+  "chu": "NÓI",
+  "bat_dau": 0.412,
+  "ket_thuc": 0.671
+ },
+ {
+  "chu": "ANH",
+  "bat_dau": 0.671,
+  "ket_thuc": 0.888
+ },
+ {
+  "chu": "BIẾT",
+  "bat_dau": 0.888,
+  "ket_thuc": 1.078
+ },
+ {
+  "chu": "BAY",
+  "bat_dau": 1.078,
+  "ket_thuc": 1.404
+ }
+]

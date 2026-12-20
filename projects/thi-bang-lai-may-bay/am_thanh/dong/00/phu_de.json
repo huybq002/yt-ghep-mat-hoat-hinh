@@ -1,0 +1,42 @@
+[
+ {
+  "chu": "CẢNH BÁO",
+  "bat_dau": 0.128,
+  "ket_thuc": 0.608
+ },
+ {
+  "chu": "CHIM",
+  "bat_dau": 1.373,
+  "ket_thuc": 1.551
+ },
+ {
+  "chu": "CÁNH CỤT",
+  "bat_dau": 1.551,
+  "ket_thuc": 1.942
+ },
+ {
+  "chu": "NÀY",
+  "bat_dau": 1.942,
+  "ket_thuc": 2.165
+ },
+ {
+  "chu": "VỪA",
+  "bat_dau": 2.165,
+  "ket_thuc": 2.366
+ },
+ {
+  "chu": "XIN",
+  "bat_dau": 2.366,
+  "ket_thuc": 2.6
+ },
+ {
+  "chu": "BẰNG",
+  "bat_dau": 2.6,
+  "ket_thuc": 2.812
+ },
+ {
+  "chu": "PHI CÔNG",
+  "bat_dau": 2.812,
+  "ket_thuc": 3.281
+ }
+]

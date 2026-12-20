@@ -1,0 +1,47 @@
+[
+ {
+  "chu": "Chim",
+  "bat_dau": 0.117,
+  "ket_thuc": 0.318
+ },
+ {
+  "chu": "cánh",
+  "bat_dau": 0.318,
+  "ket_thuc": 0.575
+ },
+ {
+  "chu": "cụt",
+  "bat_dau": 0.575,
+  "ket_thuc": 0.798
+ },
+ {
+  "chu": "nhảy",
+  "bat_dau": 0.798,
+  "ket_thuc": 1.144
+ },
+ {
+  "chu": "Rơi",
+  "bat_dau": 1.92,
+  "ket_thuc": 2.076
+ },
+ {
+  "chu": "đúng",
+  "bat_dau": 2.076,
+  "ket_thuc": 2.299
+ },
+ {
+  "chu": "như",
+  "bat_dau": 2.299,
+  "ket_thuc": 2.511
+ },
+ {
+  "chu": "lý",
+  "bat_dau": 2.511,
+  "ket_thuc": 2.723
+ },
+ {
+  "chu": "thuyết",
+  "bat_dau": 2.723,
+  "ket_thuc": 2.98
+ }
+]

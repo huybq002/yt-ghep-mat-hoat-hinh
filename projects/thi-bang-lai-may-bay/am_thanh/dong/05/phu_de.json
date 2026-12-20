@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "GIÓ",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.337
+ },
+ {
+  "chu": "HÔM",
+  "bat_dau": 0.337,
+  "ket_thuc": 0.507
+ },
+ {
+  "chu": "NAY",
+  "bat_dau": 0.507,
+  "ket_thuc": 0.687
+ },
+ {
+  "chu": "YẾU",
+  "bat_dau": 0.687,
+  "ket_thuc": 0.839
+ },
+ {
+  "chu": "QUÁ",
+  "bat_dau": 0.839,
+  "ket_thuc": 1.085
+ }
+]

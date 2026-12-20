@@ -1,0 +1,87 @@
+[
+ {
+  "chu": "Cất",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.345
+ },
+ {
+  "chu": "cánh",
+  "bat_dau": 0.345,
+  "ket_thuc": 0.752
+ },
+ {
+  "chu": "không",
+  "bat_dau": 0.902,
+  "ket_thuc": 1.255
+ },
+ {
+  "chu": "điểm",
+  "bat_dau": 1.255,
+  "ket_thuc": 1.69
+ },
+ {
+  "chu": "Bay",
+  "bat_dau": 2.604,
+  "ket_thuc": 3.08
+ },
+ {
+  "chu": "không",
+  "bat_dau": 3.229,
+  "ket_thuc": 3.569
+ },
+ {
+  "chu": "điểm",
+  "bat_dau": 3.569,
+  "ket_thuc": 4.017
+ },
+ {
+  "chu": "Hạ",
+  "bat_dau": 4.928,
+  "ket_thuc": 5.24
+ },
+ {
+  "chu": "cánh",
+  "bat_dau": 5.24,
+  "ket_thuc": 5.675
+ },
+ {
+  "chu": "mười",
+  "bat_dau": 5.865,
+  "ket_thuc": 6.164
+ },
+ {
+  "chu": "điểm",
+  "bat_dau": 6.164,
+  "ket_thuc": 6.613
+ },
+ {
+  "chu": "Vì",
+  "bat_dau": 7.523,
+  "ket_thuc": 7.89
+ },
+ {
+  "chu": "anh",
+  "bat_dau": 7.89,
+  "ket_thuc": 8.107
+ },
+ {
+  "chu": "chưa",
+  "bat_dau": 8.107,
+  "ket_thuc": 8.338
+ },
+ {
+  "chu": "từng",
+  "bat_dau": 8.338,
+  "ket_thuc": 8.61
+ },
+ {
+  "chu": "cất",
+  "bat_dau": 8.61,
+  "ket_thuc": 8.827
+ },
+ {
+  "chu": "cánh",
+  "bat_dau": 8.827,
+  "ket_thuc": 9.208
+ }
+]

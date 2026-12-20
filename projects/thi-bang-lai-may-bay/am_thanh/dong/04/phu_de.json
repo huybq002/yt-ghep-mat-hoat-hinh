@@ -1,0 +1,52 @@
+[
+ {
+  "chu": "CHIM",
+  "bat_dau": 0.117,
+  "ket_thuc": 0.296
+ },
+ {
+  "chu": "CÁNH CỤT",
+  "bat_dau": 0.296,
+  "ket_thuc": 0.72
+ },
+ {
+  "chu": "CHẠY",
+  "bat_dau": 0.72,
+  "ket_thuc": 0.965
+ },
+ {
+  "chu": "HAI",
+  "bat_dau": 0.965,
+  "ket_thuc": 1.177
+ },
+ {
+  "chu": "TRĂM",
+  "bat_dau": 1.177,
+  "ket_thuc": 1.367
+ },
+ {
+  "chu": "MÉT",
+  "bat_dau": 1.367,
+  "ket_thuc": 1.59
+ },
+ {
+  "chu": "RỒI",
+  "bat_dau": 2.355,
+  "ket_thuc": 2.545
+ },
+ {
+  "chu": "NGÃ",
+  "bat_dau": 2.545,
+  "ket_thuc": 2.812
+ },
+ {
+  "chu": "SẤP",
+  "bat_dau": 2.812,
+  "ket_thuc": 3.036
+ },
+ {
+  "chu": "MẶT",
+  "bat_dau": 3.036,
+  "ket_thuc": 3.214
+ }
+]

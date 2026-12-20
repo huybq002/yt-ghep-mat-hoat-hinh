@@ -1,0 +1,37 @@
+[
+ {
+  "chu": "Lần",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.508
+ },
+ {
+  "chu": "ba",
+  "bat_dau": 0.508,
+  "ket_thuc": 0.888
+ },
+ {
+  "chu": "Cho",
+  "bat_dau": 1.803,
+  "ket_thuc": 2.17
+ },
+ {
+  "chu": "anh",
+  "bat_dau": 2.17,
+  "ket_thuc": 2.428
+ },
+ {
+  "chu": "một",
+  "bat_dau": 2.428,
+  "ket_thuc": 2.645
+ },
+ {
+  "chu": "cú",
+  "bat_dau": 2.645,
+  "ket_thuc": 2.849
+ },
+ {
+  "chu": "đẩy",
+  "bat_dau": 2.849,
+  "ket_thuc": 3.27
+ }
+]

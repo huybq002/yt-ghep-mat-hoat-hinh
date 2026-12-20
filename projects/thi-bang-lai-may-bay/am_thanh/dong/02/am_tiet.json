@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "Biết",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.337
+ },
+ {
+  "chu": "chứ",
+  "bat_dau": 0.337,
+  "ket_thuc": 0.583
+ },
+ {
+  "chu": "Tôi",
+  "bat_dau": 1.205,
+  "ket_thuc": 1.423
+ },
+ {
+  "chu": "có",
+  "bat_dau": 1.423,
+  "ket_thuc": 1.546
+ },
+ {
+  "chu": "cánh",
+  "bat_dau": 1.546,
+  "ket_thuc": 1.811
+ }
+]

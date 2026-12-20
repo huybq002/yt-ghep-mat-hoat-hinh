@@ -1,0 +1,117 @@
+{
+ "dong": [
+  {
+   "i": 0,
+   "sp": "N",
+   "txt": "Cảnh_báo! Chim cánh_cụt này vừa xin bằng phi_công!",
+   "start": 0.25,
+   "end": 3.731,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/00/giong_doc.mp3"
+  },
+  {
+   "i": 1,
+   "sp": "O",
+   "txt": "Anh nói anh biết bay?",
+   "start": 4.011,
+   "end": 5.615,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/01/giong_doc.mp3"
+  },
+  {
+   "i": 2,
+   "sp": "P",
+   "txt": "Biết chứ! Tôi có cánh!",
+   "start": 5.895,
+   "end": 7.906,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/02/giong_doc.mp3"
+  },
+  {
+   "i": 3,
+   "sp": "O",
+   "txt": "Cất cánh thử đi.",
+   "start": 8.186,
+   "end": 9.573,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/03/giong_doc.mp3"
+  },
+  {
+   "i": 4,
+   "sp": "N",
+   "txt": "Chim cánh_cụt chạy hai trăm mét. Rồi ngã sấp mặt.",
+   "start": 9.853,
+   "end": 13.267,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/04/giong_doc.mp3"
+  },
+  {
+   "i": 5,
+   "sp": "P",
+   "txt": "Gió hôm nay yếu quá!",
+   "start": 13.547,
+   "end": 14.832,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/05/giong_doc.mp3"
+  },
+  {
+   "i": 6,
+   "sp": "O",
+   "txt": "Lần hai. Nhảy từ vách đá.",
+   "start": 15.112,
+   "end": 18.419,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/06/giong_doc.mp3"
+  },
+  {
+   "i": 7,
+   "sp": "N",
+   "txt": "Chim cánh_cụt nhảy. Rơi đúng như lý_thuyết.",
+   "start": 18.699,
+   "end": 21.879,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/07/giong_doc.mp3"
+  },
+  {
+   "i": 8,
+   "sp": "P",
+   "txt": "Tôi đang bay xuống! Bay xuống cũng là bay!",
+   "start": 22.159,
+   "end": 24.918,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/08/giong_doc.mp3"
+  },
+  {
+   "i": 9,
+   "sp": "O",
+   "txt": "Lần ba. Cho anh một cú đẩy.",
+   "start": 25.198,
+   "end": 28.668,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/09/giong_doc.mp3"
+  },
+  {
+   "i": 10,
+   "sp": "N",
+   "txt": "Đồng_nghiệp đẩy mạnh. Hai con cùng ngã.",
+   "start": 28.948,
+   "end": 31.96,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/10/giong_doc.mp3"
+  },
+  {
+   "i": 11,
+   "sp": "O",
+   "txt": "Cất cánh: không điểm. Bay: không điểm. Hạ cánh: mười điểm. Vì anh chưa từng cất cánh.",
+   "start": 32.24,
+   "end": 41.648,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/11/giong_doc.mp3"
+  },
+  {
+   "i": 12,
+   "sp": "O",
+   "txt": "Anh đậu!",
+   "start": 42.628,
+   "end": 43.526,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/12/giong_doc.mp3"
+  },
+  {
+   "i": 13,
+   "sp": "P",
+   "txt": "Tôi đã nói rồi. Hạ cánh là sở_trường của tôi.",
+   "start": 44.306,
+   "end": 47.293,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/thi-bang-lai-may-bay/dung/../am_thanh/dong/13/giong_doc.mp3"
+  }
+ ],
+ "tong": 49.77
+}

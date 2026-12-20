@@ -1,0 +1,52 @@
+[
+ {
+  "chu": "TÔI",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.375
+ },
+ {
+  "chu": "ĐÃ",
+  "bat_dau": 0.375,
+  "ket_thuc": 0.498
+ },
+ {
+  "chu": "NÓI",
+  "bat_dau": 0.498,
+  "ket_thuc": 0.668
+ },
+ {
+  "chu": "RỒI",
+  "bat_dau": 0.668,
+  "ket_thuc": 0.895
+ },
+ {
+  "chu": "HẠ",
+  "bat_dau": 1.518,
+  "ket_thuc": 1.698
+ },
+ {
+  "chu": "CÁNH",
+  "bat_dau": 1.698,
+  "ket_thuc": 1.915
+ },
+ {
+  "chu": "LÀ",
+  "bat_dau": 1.916,
+  "ket_thuc": 2.029
+ },
+ {
+  "chu": "SỞ TRƯỜNG",
+  "bat_dau": 2.029,
+  "ket_thuc": 2.427
+ },
+ {
+  "chu": "CỦA",
+  "bat_dau": 2.427,
+  "ket_thuc": 2.531
+ },
+ {
+  "chu": "TÔI",
+  "bat_dau": 2.531,
+  "ket_thuc": 2.787
+ }
+]
