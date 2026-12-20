@@ -5,7 +5,12 @@ D|Tuyệt_vời. Anh biết gõ máy_tính không?
 O|Biết chứ! Mỗi tay gõ một cái email!
 N|Tay số ba gửi nhầm cho sếp.
 D|Thôi được. Anh được nhận.
-O|Thật hả? Vậy lương bao_nhiêu?
-D|Anh làm việc của tám người. Lương thì của một người.
+N|Ngày đầu đi làm, anh gặp đồng_nghiệp con lười.
+L|Báo_cáo này... để tuần sau... nhé...
+O|Tuần sau á? Tôi làm xong tám cái báo_cáo trong một phút!
+L|Vậy... anh làm luôn... phần của tôi... nhé...
+N|Cuối tháng, bạch_tuộc đi hỏi lương.
+D|Anh làm việc của chín người. Lương thì của một người.
 O|...
 N|Bạch_tuộc quyết_định bò về nhà.
+L|Mai... nhớ... làm giùm... nhé...

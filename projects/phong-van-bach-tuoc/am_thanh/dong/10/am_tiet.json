@@ -1,37 +1,42 @@
 [
  {
-  "chu": "Bạch",
+  "chu": "Vậy",
   "bat_dau": 0.1,
-  "ket_thuc": 0.346
+  "ket_thuc": 0.636
  },
  {
-  "chu": "tuộc",
-  "bat_dau": 0.346,
-  "ket_thuc": 0.489
+  "chu": "anh",
+  "bat_dau": 0.636,
+  "ket_thuc": 1.011
  },
  {
-  "chu": "quyết",
-  "bat_dau": 0.489,
-  "ket_thuc": 0.633
+  "chu": "làm",
+  "bat_dau": 1.011,
+  "ket_thuc": 1.314
  },
  {
-  "chu": "định",
-  "bat_dau": 0.633,
-  "ket_thuc": 0.827
+  "chu": "luôn",
+  "bat_dau": 1.314,
+  "ket_thuc": 1.707
  },
  {
-  "chu": "bò",
-  "bat_dau": 0.827,
-  "ket_thuc": 1.022
+  "chu": "phần",
+  "bat_dau": 1.707,
+  "ket_thuc": 2.207
  },
  {
-  "chu": "về",
-  "bat_dau": 1.022,
-  "ket_thuc": 1.145
+  "chu": "của",
+  "bat_dau": 2.207,
+  "ket_thuc": 2.421
  },
  {
-  "chu": "nhà",
-  "bat_dau": 1.145,
-  "ket_thuc": 1.442
+  "chu": "tôi",
+  "bat_dau": 2.421,
+  "ket_thuc": 2.796
+ },
+ {
+  "chu": "nhé",
+  "bat_dau": 2.796,
+  "ket_thuc": 3.296
  }
 ]

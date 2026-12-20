@@ -5,89 +5,129 @@
    "sp": "N",
    "txt": "Hôm_nay, bạch_tuộc đi phỏng_vấn xin việc.",
    "start": 0.25,
-   "end": 2.938,
+   "end": 2.445,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/00/giong_doc.mp3"
   },
   {
    "i": 1,
    "sp": "D",
    "txt": "Anh có kỹ_năng gì?",
-   "start": 3.218,
-   "end": 5.09,
+   "start": 2.725,
+   "end": 4.029,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/01/giong_doc.mp3"
   },
   {
    "i": 2,
    "sp": "O",
    "txt": "Tôi làm được tám việc cùng một lúc!",
-   "start": 5.37,
-   "end": 7.482,
+   "start": 4.309,
+   "end": 5.972,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/02/giong_doc.mp3"
   },
   {
    "i": 3,
    "sp": "D",
    "txt": "Tuyệt_vời. Anh biết gõ máy_tính không?",
-   "start": 7.762,
-   "end": 11.17,
+   "start": 6.252,
+   "end": 9.102,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/03/giong_doc.mp3"
   },
   {
    "i": 4,
    "sp": "O",
    "txt": "Biết chứ! Mỗi tay gõ một cái email!",
-   "start": 11.45,
-   "end": 14.594,
+   "start": 9.382,
+   "end": 12.072,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/04/giong_doc.mp3"
   },
   {
    "i": 5,
    "sp": "N",
    "txt": "Tay số ba gửi nhầm cho sếp.",
-   "start": 14.874,
-   "end": 17.082,
+   "start": 12.352,
+   "end": 14.086,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/05/giong_doc.mp3"
   },
   {
    "i": 6,
    "sp": "D",
    "txt": "Thôi được. Anh được nhận.",
-   "start": 17.362,
-   "end": 20.242,
+   "start": 14.366,
+   "end": 16.692,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/06/giong_doc.mp3"
   },
   {
    "i": 7,
-   "sp": "O",
-   "txt": "Thật hả? Vậy lương bao_nhiêu?",
-   "start": 20.522,
-   "end": 23.21,
+   "sp": "N",
+   "txt": "Ngày đầu đi làm, anh gặp đồng_nghiệp con lười.",
+   "start": 16.972,
+   "end": 19.444,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/07/giong_doc.mp3"
   },
   {
    "i": 8,
-   "sp": "D",
-   "txt": "Anh làm việc của tám người. Lương thì của một người.",
-   "start": 23.49,
-   "end": 27.522,
+   "sp": "L",
+   "txt": "Báo_cáo này... để tuần sau... nhé...",
+   "start": 19.724,
+   "end": 22.72,
    "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/08/giong_doc.mp3"
   },
   {
    "i": 9,
    "sp": "O",
-   "txt": "...",
-   "sil": true,
-   "start": 27.802,
-   "end": 28.902
+   "txt": "Tuần sau á? Tôi làm xong tám cái báo_cáo trong một phút!",
+   "start": 23.0,
+   "end": 26.373,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/09/giong_doc.mp3"
   },
   {
    "i": 10,
+   "sp": "L",
+   "txt": "Vậy... anh làm luôn... phần của tôi... nhé...",
+   "start": 26.653,
+   "end": 30.149,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/10/giong_doc.mp3"
+  },
+  {
+   "i": 11,
+   "sp": "N",
+   "txt": "Cuối tháng, bạch_tuộc đi hỏi lương.",
+   "start": 30.429,
+   "end": 32.368,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/11/giong_doc.mp3"
+  },
+  {
+   "i": 12,
+   "sp": "D",
+   "txt": "Anh làm việc của chín người. Lương thì của một người.",
+   "start": 32.648,
+   "end": 36.123,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/12/giong_doc.mp3"
+  },
+  {
+   "i": 13,
+   "sp": "O",
+   "txt": "...",
+   "sil": true,
+   "start": 36.403,
+   "end": 37.503
+  },
+  {
+   "i": 14,
    "sp": "N",
    "txt": "Bạch_tuộc quyết_định bò về nhà.",
-   "start": 29.152,
-   "end": 31.288,
-   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/10/giong_doc.mp3"
+   "start": 37.753,
+   "end": 39.395,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/14/giong_doc.mp3"
+  },
+  {
+   "i": 15,
+   "sp": "L",
+   "txt": "Mai... nhớ... làm giùm... nhé...",
+   "start": 39.675,
+   "end": 42.707,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/15/giong_doc.mp3"
   }
  ],
- "tong": 33.77
+ "tong": 45.19
 }

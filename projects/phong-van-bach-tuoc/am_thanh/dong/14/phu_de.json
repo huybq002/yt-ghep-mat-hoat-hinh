@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "BẠCH TUỘC",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.489
+ },
+ {
+  "chu": "QUYẾT ĐỊNH",
+  "bat_dau": 0.489,
+  "ket_thuc": 0.827
+ },
+ {
+  "chu": "BÒ",
+  "bat_dau": 0.827,
+  "ket_thuc": 1.022
+ },
+ {
+  "chu": "VỀ",
+  "bat_dau": 1.022,
+  "ket_thuc": 1.145
+ },
+ {
+  "chu": "NHÀ",
+  "bat_dau": 1.145,
+  "ket_thuc": 1.442
+ }
+]

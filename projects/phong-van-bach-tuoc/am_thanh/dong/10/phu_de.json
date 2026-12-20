@@ -1,27 +1,42 @@
 [
  {
-  "chu": "BẠCH TUỘC",
+  "chu": "VẬY",
   "bat_dau": 0.1,
-  "ket_thuc": 0.489
+  "ket_thuc": 0.636
  },
  {
-  "chu": "QUYẾT ĐỊNH",
-  "bat_dau": 0.489,
-  "ket_thuc": 0.827
+  "chu": "ANH",
+  "bat_dau": 0.636,
+  "ket_thuc": 1.011
  },
  {
-  "chu": "BÒ",
-  "bat_dau": 0.827,
-  "ket_thuc": 1.022
+  "chu": "LÀM",
+  "bat_dau": 1.011,
+  "ket_thuc": 1.314
  },
  {
-  "chu": "VỀ",
-  "bat_dau": 1.022,
-  "ket_thuc": 1.145
+  "chu": "LUÔN",
+  "bat_dau": 1.314,
+  "ket_thuc": 1.707
  },
  {
-  "chu": "NHÀ",
-  "bat_dau": 1.145,
-  "ket_thuc": 1.442
+  "chu": "PHẦN",
+  "bat_dau": 1.707,
+  "ket_thuc": 2.207
+ },
+ {
+  "chu": "CỦA",
+  "bat_dau": 2.207,
+  "ket_thuc": 2.421
+ },
+ {
+  "chu": "TÔI",
+  "bat_dau": 2.421,
+  "ket_thuc": 2.796
+ },
+ {
+  "chu": "NHÉ",
+  "bat_dau": 2.796,
+  "ket_thuc": 3.296
  }
 ]

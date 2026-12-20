@@ -7,7 +7,7 @@ for d in dong:
     i=d['i']
     if d.get('sil'):
         d.update(start=round(cur,3),end=round(cur+1.1,3));cur+=1.1+0.25;tim.append(d);continue
-    mp=f'{D}/am_thanh/dong/{i:02d}/giong_doc.mp3';L=dur(mp)
+    mp=f'{D}/am_thanh/dong/{i:02d}/giong_doc.mp3';pd=json.load(open(f'{D}/am_thanh/dong/{i:02d}/phu_de.json'));L=pd[-1]['ket_thuc']+0.2
     d.update(start=round(cur,3),end=round(cur+L,3),mp3=mp);tim.append(d)
     for c in json.load(open(f'{D}/am_thanh/dong/{i:02d}/phu_de.json')):
         cap.append(dict(chu=c['chu'],bat_dau=round(c['bat_dau']+cur,3),ket_thuc=round(c['ket_thuc']+cur,3),sp=d['sp']))
