@@ -1,0 +1,532 @@
+[
+ {
+  "chu": "Bạch",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.334
+ },
+ {
+  "chu": "tuộc",
+  "bat_dau": 0.334,
+  "ket_thuc": 0.5
+ },
+ {
+  "chu": "có",
+  "bat_dau": 0.5,
+  "ket_thuc": 0.608
+ },
+ {
+  "chu": "ba",
+  "bat_dau": 0.608,
+  "ket_thuc": 0.784
+ },
+ {
+  "chu": "trái",
+  "bat_dau": 0.784,
+  "ket_thuc": 0.959
+ },
+ {
+  "chu": "tim",
+  "bat_dau": 0.959,
+  "ket_thuc": 1.233
+ },
+ {
+  "chu": "Nghe",
+  "bat_dau": 1.876,
+  "ket_thuc": 2.13
+ },
+ {
+  "chu": "ngầu",
+  "bat_dau": 2.13,
+  "ket_thuc": 2.325
+ },
+ {
+  "chu": "đúng",
+  "bat_dau": 2.325,
+  "ket_thuc": 2.501
+ },
+ {
+  "chu": "không",
+  "bat_dau": 2.501,
+  "ket_thuc": 2.745
+ },
+ {
+  "chu": "Nhưng",
+  "bat_dau": 3.4,
+  "ket_thuc": 3.683
+ },
+ {
+  "chu": "có",
+  "bat_dau": 3.683,
+  "ket_thuc": 3.78
+ },
+ {
+  "chu": "một",
+  "bat_dau": 3.78,
+  "ket_thuc": 3.937
+ },
+ {
+  "chu": "trái",
+  "bat_dau": 3.937,
+  "ket_thuc": 4.132
+ },
+ {
+  "chu": "rất",
+  "bat_dau": 4.132,
+  "ket_thuc": 4.288
+ },
+ {
+  "chu": "lười",
+  "bat_dau": 4.288,
+  "ket_thuc": 4.532
+ },
+ {
+  "chu": "Hai",
+  "bat_dau": 5.187,
+  "ket_thuc": 5.402
+ },
+ {
+  "chu": "trái",
+  "bat_dau": 5.402,
+  "ket_thuc": 5.607
+ },
+ {
+  "chu": "nhỏ",
+  "bat_dau": 5.607,
+  "ket_thuc": 5.812
+ },
+ {
+  "chu": "bơm",
+  "bat_dau": 5.812,
+  "ket_thuc": 6.007
+ },
+ {
+  "chu": "máu",
+  "bat_dau": 6.007,
+  "ket_thuc": 6.183
+ },
+ {
+  "chu": "qua",
+  "bat_dau": 6.183,
+  "ket_thuc": 6.368
+ },
+ {
+  "chu": "mang",
+  "bat_dau": 6.368,
+  "ket_thuc": 6.632
+ },
+ {
+  "chu": "Trái",
+  "bat_dau": 7.286,
+  "ket_thuc": 7.54
+ },
+ {
+  "chu": "to",
+  "bat_dau": 7.54,
+  "ket_thuc": 7.726
+ },
+ {
+  "chu": "còn",
+  "bat_dau": 7.726,
+  "ket_thuc": 7.921
+ },
+ {
+  "chu": "lại",
+  "bat_dau": 7.921,
+  "ket_thuc": 8.048
+ },
+ {
+  "chu": "bơm",
+  "bat_dau": 8.048,
+  "ket_thuc": 8.224
+ },
+ {
+  "chu": "máu",
+  "bat_dau": 8.224,
+  "ket_thuc": 8.429
+ },
+ {
+  "chu": "đi",
+  "bat_dau": 8.429,
+  "ket_thuc": 8.527
+ },
+ {
+  "chu": "khắp",
+  "bat_dau": 8.527,
+  "ket_thuc": 8.712
+ },
+ {
+  "chu": "cơ",
+  "bat_dau": 8.712,
+  "ket_thuc": 8.839
+ },
+ {
+  "chu": "thể",
+  "bat_dau": 8.839,
+  "ket_thuc": 9.181
+ },
+ {
+  "chu": "Vấn",
+  "bat_dau": 9.835,
+  "ket_thuc": 10.089
+ },
+ {
+  "chu": "đề",
+  "bat_dau": 10.089,
+  "ket_thuc": 10.216
+ },
+ {
+  "chu": "là",
+  "bat_dau": 10.216,
+  "ket_thuc": 10.48
+ },
+ {
+  "chu": "mỗi",
+  "bat_dau": 10.607,
+  "ket_thuc": 10.802
+ },
+ {
+  "chu": "khi",
+  "bat_dau": 10.802,
+  "ket_thuc": 10.919
+ },
+ {
+  "chu": "bơi",
+  "bat_dau": 10.919,
+  "ket_thuc": 11.202
+ },
+ {
+  "chu": "trái",
+  "bat_dau": 11.339,
+  "ket_thuc": 11.534
+ },
+ {
+  "chu": "to",
+  "bat_dau": 11.534,
+  "ket_thuc": 11.71
+ },
+ {
+  "chu": "này",
+  "bat_dau": 11.71,
+  "ket_thuc": 11.876
+ },
+ {
+  "chu": "ngừng",
+  "bat_dau": 11.876,
+  "ket_thuc": 12.071
+ },
+ {
+  "chu": "đập",
+  "bat_dau": 12.072,
+  "ket_thuc": 12.238
+ },
+ {
+  "chu": "Nên",
+  "bat_dau": 12.892,
+  "ket_thuc": 13.273
+ },
+ {
+  "chu": "bơi",
+  "bat_dau": 13.273,
+  "ket_thuc": 13.409
+ },
+ {
+  "chu": "làm",
+  "bat_dau": 13.409,
+  "ket_thuc": 13.556
+ },
+ {
+  "chu": "bạch",
+  "bat_dau": 13.556,
+  "ket_thuc": 13.712
+ },
+ {
+  "chu": "tuộc",
+  "bat_dau": 13.712,
+  "ket_thuc": 13.888
+ },
+ {
+  "chu": "mau",
+  "bat_dau": 13.888,
+  "ket_thuc": 14.044
+ },
+ {
+  "chu": "mệt",
+  "bat_dau": 14.044,
+  "ket_thuc": 14.269
+ },
+ {
+  "chu": "và",
+  "bat_dau": 14.435,
+  "ket_thuc": 14.63
+ },
+ {
+  "chu": "nó",
+  "bat_dau": 14.63,
+  "ket_thuc": 14.796
+ },
+ {
+  "chu": "thường",
+  "bat_dau": 14.796,
+  "ket_thuc": 14.982
+ },
+ {
+  "chu": "chọn",
+  "bat_dau": 14.982,
+  "ket_thuc": 15.187
+ },
+ {
+  "chu": "bò",
+  "bat_dau": 15.187,
+  "ket_thuc": 15.441
+ },
+ {
+  "chu": "Máu",
+  "bat_dau": 16.095,
+  "ket_thuc": 16.427
+ },
+ {
+  "chu": "nó",
+  "bat_dau": 16.427,
+  "ket_thuc": 16.573
+ },
+ {
+  "chu": "màu",
+  "bat_dau": 16.573,
+  "ket_thuc": 16.73
+ },
+ {
+  "chu": "xanh",
+  "bat_dau": 16.73,
+  "ket_thuc": 17.062
+ },
+ {
+  "chu": "vì",
+  "bat_dau": 17.179,
+  "ket_thuc": 17.394
+ },
+ {
+  "chu": "chứa",
+  "bat_dau": 17.394,
+  "ket_thuc": 17.618
+ },
+ {
+  "chu": "đồng",
+  "bat_dau": 17.618,
+  "ket_thuc": 17.863
+ },
+ {
+  "chu": "Nó",
+  "bat_dau": 18.517,
+  "ket_thuc": 18.829
+ },
+ {
+  "chu": "còn",
+  "bat_dau": 18.829,
+  "ket_thuc": 19.025
+ },
+ {
+  "chu": "có",
+  "bat_dau": 19.025,
+  "ket_thuc": 19.122
+ },
+ {
+  "chu": "hơn",
+  "bat_dau": 19.122,
+  "ket_thuc": 19.327
+ },
+ {
+  "chu": "năm",
+  "bat_dau": 19.327,
+  "ket_thuc": 19.474
+ },
+ {
+  "chu": "trăm",
+  "bat_dau": 19.474,
+  "ket_thuc": 19.64
+ },
+ {
+  "chu": "triệu",
+  "bat_dau": 19.64,
+  "ket_thuc": 19.816
+ },
+ {
+  "chu": "nơ",
+  "bat_dau": 19.816,
+  "ket_thuc": 19.972
+ },
+ {
+  "chu": "ron",
+  "bat_dau": 19.972,
+  "ket_thuc": 20.226
+ },
+ {
+  "chu": "ngang",
+  "bat_dau": 20.353,
+  "ket_thuc": 20.607
+ },
+ {
+  "chu": "một",
+  "bat_dau": 20.607,
+  "ket_thuc": 20.753
+ },
+ {
+  "chu": "con",
+  "bat_dau": 20.753,
+  "ket_thuc": 20.909
+ },
+ {
+  "chu": "chó",
+  "bat_dau": 20.909,
+  "ket_thuc": 21.202
+ },
+ {
+  "chu": "Hai",
+  "bat_dau": 21.857,
+  "ket_thuc": 22.032
+ },
+ {
+  "chu": "phần",
+  "bat_dau": 22.032,
+  "ket_thuc": 22.228
+ },
+ {
+  "chu": "ba",
+  "bat_dau": 22.228,
+  "ket_thuc": 22.364
+ },
+ {
+  "chu": "số",
+  "bat_dau": 22.364,
+  "ket_thuc": 22.54
+ },
+ {
+  "chu": "đó",
+  "bat_dau": 22.54,
+  "ket_thuc": 22.726
+ },
+ {
+  "chu": "nằm",
+  "bat_dau": 22.726,
+  "ket_thuc": 22.95
+ },
+ {
+  "chu": "ở",
+  "bat_dau": 22.95,
+  "ket_thuc": 23.019
+ },
+ {
+  "chu": "tám",
+  "bat_dau": 23.019,
+  "ket_thuc": 23.243
+ },
+ {
+  "chu": "cái",
+  "bat_dau": 23.243,
+  "ket_thuc": 23.39
+ },
+ {
+  "chu": "tay",
+  "bat_dau": 23.39,
+  "ket_thuc": 23.624
+ },
+ {
+  "chu": "Nên",
+  "bat_dau": 24.279,
+  "ket_thuc": 24.65
+ },
+ {
+  "chu": "tay",
+  "bat_dau": 24.65,
+  "ket_thuc": 24.845
+ },
+ {
+  "chu": "nó",
+  "bat_dau": 24.845,
+  "ket_thuc": 24.962
+ },
+ {
+  "chu": "tự",
+  "bat_dau": 24.962,
+  "ket_thuc": 25.109
+ },
+ {
+  "chu": "làm",
+  "bat_dau": 25.109,
+  "ket_thuc": 25.294
+ },
+ {
+  "chu": "được",
+  "bat_dau": 25.294,
+  "ket_thuc": 25.392
+ },
+ {
+  "chu": "vài",
+  "bat_dau": 25.392,
+  "ket_thuc": 25.528
+ },
+ {
+  "chu": "việc",
+  "bat_dau": 25.529,
+  "ket_thuc": 25.734
+ },
+ {
+  "chu": "không",
+  "bat_dau": 25.88,
+  "ket_thuc": 26.085
+ },
+ {
+  "chu": "cần",
+  "bat_dau": 26.085,
+  "ket_thuc": 26.251
+ },
+ {
+  "chu": "hỏi",
+  "bat_dau": 26.251,
+  "ket_thuc": 26.398
+ },
+ {
+  "chu": "não",
+  "bat_dau": 26.398,
+  "ket_thuc": 26.71
+ },
+ {
+  "chu": "Vậy",
+  "bat_dau": 27.364,
+  "ket_thuc": 27.599
+ },
+ {
+  "chu": "theo",
+  "bat_dau": 27.599,
+  "ket_thuc": 27.726
+ },
+ {
+  "chu": "bạn",
+  "bat_dau": 27.726,
+  "ket_thuc": 28.019
+ },
+ {
+  "chu": "nên",
+  "bat_dau": 28.126,
+  "ket_thuc": 28.351
+ },
+ {
+  "chu": "bơi",
+  "bat_dau": 28.351,
+  "ket_thuc": 28.644
+ },
+ {
+  "chu": "hay",
+  "bat_dau": 28.771,
+  "ket_thuc": 28.917
+ },
+ {
+  "chu": "nên",
+  "bat_dau": 28.917,
+  "ket_thuc": 29.083
+ },
+ {
+  "chu": "bò",
+  "bat_dau": 29.083,
+  "ket_thuc": 29.337
+ }
+]

@@ -22,5 +22,8 @@ Máu: "Máu nó màu_xanh vì chứa đồng." → Cảnh 4 giọt máu xanh.
 Não: "Nó còn có năm_trăm triệu nơ_ron, ngang một con chó." → Cảnh 5 so với chó mắt tròn lồi.
 Chốt: "Vậy theo bạn, nên bơi hay nên bò?" (câu hỏi bình luận)
 
-## 4. Chặn hiện tại
+## 4. Trạng thái
+Video đã dựng (hình tự vẽ thay ảnh thật vì Wikimedia chặn tải). Xem bach-tuoc-ba-trai-tim-short.mp4. Lời đọc cuối cùng nằm ở loi_doc.txt (bản này đã mở rộng so với mục 3).
+
+## 5. Cũ: chặn trước đó
 Cần ~6 ảnh thật (bạch tuộc cận mặt, bạch tuộc bò dưới đáy, chó, nền biển).

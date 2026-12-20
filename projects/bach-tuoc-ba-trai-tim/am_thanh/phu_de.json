@@ -1,0 +1,492 @@
+[
+ {
+  "chu": "BẠCH TUỘC",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.5
+ },
+ {
+  "chu": "CÓ",
+  "bat_dau": 0.5,
+  "ket_thuc": 0.608
+ },
+ {
+  "chu": "BA",
+  "bat_dau": 0.608,
+  "ket_thuc": 0.784
+ },
+ {
+  "chu": "TRÁI TIM",
+  "bat_dau": 0.784,
+  "ket_thuc": 1.233
+ },
+ {
+  "chu": "NGHE",
+  "bat_dau": 1.876,
+  "ket_thuc": 2.13
+ },
+ {
+  "chu": "NGẦU",
+  "bat_dau": 2.13,
+  "ket_thuc": 2.325
+ },
+ {
+  "chu": "ĐÚNG",
+  "bat_dau": 2.325,
+  "ket_thuc": 2.501
+ },
+ {
+  "chu": "KHÔNG",
+  "bat_dau": 2.501,
+  "ket_thuc": 2.745
+ },
+ {
+  "chu": "NHƯNG",
+  "bat_dau": 3.4,
+  "ket_thuc": 3.683
+ },
+ {
+  "chu": "CÓ",
+  "bat_dau": 3.683,
+  "ket_thuc": 3.78
+ },
+ {
+  "chu": "MỘT",
+  "bat_dau": 3.78,
+  "ket_thuc": 3.937
+ },
+ {
+  "chu": "TRÁI",
+  "bat_dau": 3.937,
+  "ket_thuc": 4.132
+ },
+ {
+  "chu": "RẤT",
+  "bat_dau": 4.132,
+  "ket_thuc": 4.288
+ },
+ {
+  "chu": "LƯỜI",
+  "bat_dau": 4.288,
+  "ket_thuc": 4.532
+ },
+ {
+  "chu": "HAI",
+  "bat_dau": 5.187,
+  "ket_thuc": 5.402
+ },
+ {
+  "chu": "TRÁI",
+  "bat_dau": 5.402,
+  "ket_thuc": 5.607
+ },
+ {
+  "chu": "NHỎ",
+  "bat_dau": 5.607,
+  "ket_thuc": 5.812
+ },
+ {
+  "chu": "BƠM",
+  "bat_dau": 5.812,
+  "ket_thuc": 6.007
+ },
+ {
+  "chu": "MÁU",
+  "bat_dau": 6.007,
+  "ket_thuc": 6.183
+ },
+ {
+  "chu": "QUA",
+  "bat_dau": 6.183,
+  "ket_thuc": 6.368
+ },
+ {
+  "chu": "MANG",
+  "bat_dau": 6.368,
+  "ket_thuc": 6.632
+ },
+ {
+  "chu": "TRÁI",
+  "bat_dau": 7.286,
+  "ket_thuc": 7.54
+ },
+ {
+  "chu": "TO",
+  "bat_dau": 7.54,
+  "ket_thuc": 7.726
+ },
+ {
+  "chu": "CÒN",
+  "bat_dau": 7.726,
+  "ket_thuc": 7.921
+ },
+ {
+  "chu": "LẠI",
+  "bat_dau": 7.921,
+  "ket_thuc": 8.048
+ },
+ {
+  "chu": "BƠM",
+  "bat_dau": 8.048,
+  "ket_thuc": 8.224
+ },
+ {
+  "chu": "MÁU",
+  "bat_dau": 8.224,
+  "ket_thuc": 8.429
+ },
+ {
+  "chu": "ĐI",
+  "bat_dau": 8.429,
+  "ket_thuc": 8.527
+ },
+ {
+  "chu": "KHẮP",
+  "bat_dau": 8.527,
+  "ket_thuc": 8.712
+ },
+ {
+  "chu": "CƠ THỂ",
+  "bat_dau": 8.712,
+  "ket_thuc": 9.181
+ },
+ {
+  "chu": "VẤN ĐỀ",
+  "bat_dau": 9.835,
+  "ket_thuc": 10.216
+ },
+ {
+  "chu": "LÀ",
+  "bat_dau": 10.216,
+  "ket_thuc": 10.48
+ },
+ {
+  "chu": "MỖI",
+  "bat_dau": 10.607,
+  "ket_thuc": 10.802
+ },
+ {
+  "chu": "KHI",
+  "bat_dau": 10.802,
+  "ket_thuc": 10.919
+ },
+ {
+  "chu": "BƠI",
+  "bat_dau": 10.919,
+  "ket_thuc": 11.202
+ },
+ {
+  "chu": "TRÁI",
+  "bat_dau": 11.339,
+  "ket_thuc": 11.534
+ },
+ {
+  "chu": "TO",
+  "bat_dau": 11.534,
+  "ket_thuc": 11.71
+ },
+ {
+  "chu": "NÀY",
+  "bat_dau": 11.71,
+  "ket_thuc": 11.876
+ },
+ {
+  "chu": "NGỪNG",
+  "bat_dau": 11.876,
+  "ket_thuc": 12.071
+ },
+ {
+  "chu": "ĐẬP",
+  "bat_dau": 12.072,
+  "ket_thuc": 12.238
+ },
+ {
+  "chu": "NÊN",
+  "bat_dau": 12.892,
+  "ket_thuc": 13.273
+ },
+ {
+  "chu": "BƠI",
+  "bat_dau": 13.273,
+  "ket_thuc": 13.409
+ },
+ {
+  "chu": "LÀM",
+  "bat_dau": 13.409,
+  "ket_thuc": 13.556
+ },
+ {
+  "chu": "BẠCH TUỘC",
+  "bat_dau": 13.556,
+  "ket_thuc": 13.888
+ },
+ {
+  "chu": "MAU",
+  "bat_dau": 13.888,
+  "ket_thuc": 14.044
+ },
+ {
+  "chu": "MỆT",
+  "bat_dau": 14.044,
+  "ket_thuc": 14.269
+ },
+ {
+  "chu": "VÀ",
+  "bat_dau": 14.435,
+  "ket_thuc": 14.63
+ },
+ {
+  "chu": "NÓ",
+  "bat_dau": 14.63,
+  "ket_thuc": 14.796
+ },
+ {
+  "chu": "THƯỜNG",
+  "bat_dau": 14.796,
+  "ket_thuc": 14.982
+ },
+ {
+  "chu": "CHỌN",
+  "bat_dau": 14.982,
+  "ket_thuc": 15.187
+ },
+ {
+  "chu": "BÒ",
+  "bat_dau": 15.187,
+  "ket_thuc": 15.441
+ },
+ {
+  "chu": "MÁU",
+  "bat_dau": 16.095,
+  "ket_thuc": 16.427
+ },
+ {
+  "chu": "NÓ",
+  "bat_dau": 16.427,
+  "ket_thuc": 16.573
+ },
+ {
+  "chu": "MÀU XANH",
+  "bat_dau": 16.573,
+  "ket_thuc": 17.062
+ },
+ {
+  "chu": "VÌ",
+  "bat_dau": 17.179,
+  "ket_thuc": 17.394
+ },
+ {
+  "chu": "CHỨA",
+  "bat_dau": 17.394,
+  "ket_thuc": 17.618
+ },
+ {
+  "chu": "ĐỒNG",
+  "bat_dau": 17.618,
+  "ket_thuc": 17.863
+ },
+ {
+  "chu": "NÓ",
+  "bat_dau": 18.517,
+  "ket_thuc": 18.829
+ },
+ {
+  "chu": "CÒN",
+  "bat_dau": 18.829,
+  "ket_thuc": 19.025
+ },
+ {
+  "chu": "CÓ",
+  "bat_dau": 19.025,
+  "ket_thuc": 19.122
+ },
+ {
+  "chu": "HƠN",
+  "bat_dau": 19.122,
+  "ket_thuc": 19.327
+ },
+ {
+  "chu": "NĂM TRĂM",
+  "bat_dau": 19.327,
+  "ket_thuc": 19.64
+ },
+ {
+  "chu": "TRIỆU",
+  "bat_dau": 19.64,
+  "ket_thuc": 19.816
+ },
+ {
+  "chu": "NƠ RON",
+  "bat_dau": 19.816,
+  "ket_thuc": 20.226
+ },
+ {
+  "chu": "NGANG",
+  "bat_dau": 20.353,
+  "ket_thuc": 20.607
+ },
+ {
+  "chu": "MỘT",
+  "bat_dau": 20.607,
+  "ket_thuc": 20.753
+ },
+ {
+  "chu": "CON",
+  "bat_dau": 20.753,
+  "ket_thuc": 20.909
+ },
+ {
+  "chu": "CHÓ",
+  "bat_dau": 20.909,
+  "ket_thuc": 21.202
+ },
+ {
+  "chu": "HAI",
+  "bat_dau": 21.857,
+  "ket_thuc": 22.032
+ },
+ {
+  "chu": "PHẦN",
+  "bat_dau": 22.032,
+  "ket_thuc": 22.228
+ },
+ {
+  "chu": "BA",
+  "bat_dau": 22.228,
+  "ket_thuc": 22.364
+ },
+ {
+  "chu": "SỐ",
+  "bat_dau": 22.364,
+  "ket_thuc": 22.54
+ },
+ {
+  "chu": "ĐÓ",
+  "bat_dau": 22.54,
+  "ket_thuc": 22.726
+ },
+ {
+  "chu": "NẰM",
+  "bat_dau": 22.726,
+  "ket_thuc": 22.95
+ },
+ {
+  "chu": "Ở",
+  "bat_dau": 22.95,
+  "ket_thuc": 23.019
+ },
+ {
+  "chu": "TÁM",
+  "bat_dau": 23.019,
+  "ket_thuc": 23.243
+ },
+ {
+  "chu": "CÁI",
+  "bat_dau": 23.243,
+  "ket_thuc": 23.39
+ },
+ {
+  "chu": "TAY",
+  "bat_dau": 23.39,
+  "ket_thuc": 23.624
+ },
+ {
+  "chu": "NÊN",
+  "bat_dau": 24.279,
+  "ket_thuc": 24.65
+ },
+ {
+  "chu": "TAY",
+  "bat_dau": 24.65,
+  "ket_thuc": 24.845
+ },
+ {
+  "chu": "NÓ",
+  "bat_dau": 24.845,
+  "ket_thuc": 24.962
+ },
+ {
+  "chu": "TỰ",
+  "bat_dau": 24.962,
+  "ket_thuc": 25.109
+ },
+ {
+  "chu": "LÀM",
+  "bat_dau": 25.109,
+  "ket_thuc": 25.294
+ },
+ {
+  "chu": "ĐƯỢC",
+  "bat_dau": 25.294,
+  "ket_thuc": 25.392
+ },
+ {
+  "chu": "VÀI",
+  "bat_dau": 25.392,
+  "ket_thuc": 25.528
+ },
+ {
+  "chu": "VIỆC",
+  "bat_dau": 25.529,
+  "ket_thuc": 25.734
+ },
+ {
+  "chu": "KHÔNG",
+  "bat_dau": 25.88,
+  "ket_thuc": 26.085
+ },
+ {
+  "chu": "CẦN",
+  "bat_dau": 26.085,
+  "ket_thuc": 26.251
+ },
+ {
+  "chu": "HỎI",
+  "bat_dau": 26.251,
+  "ket_thuc": 26.398
+ },
+ {
+  "chu": "NÃO",
+  "bat_dau": 26.398,
+  "ket_thuc": 26.71
+ },
+ {
+  "chu": "VẬY",
+  "bat_dau": 27.364,
+  "ket_thuc": 27.599
+ },
+ {
+  "chu": "THEO",
+  "bat_dau": 27.599,
+  "ket_thuc": 27.726
+ },
+ {
+  "chu": "BẠN",
+  "bat_dau": 27.726,
+  "ket_thuc": 28.019
+ },
+ {
+  "chu": "NÊN",
+  "bat_dau": 28.126,
+  "ket_thuc": 28.351
+ },
+ {
+  "chu": "BƠI",
+  "bat_dau": 28.351,
+  "ket_thuc": 28.644
+ },
+ {
+  "chu": "HAY",
+  "bat_dau": 28.771,
+  "ket_thuc": 28.917
+ },
+ {
+  "chu": "NÊN",
+  "bat_dau": 28.917,
+  "ket_thuc": 29.083
+ },
+ {
+  "chu": "BÒ",
+  "bat_dau": 29.083,
+  "ket_thuc": 29.337
+ }
+]
