@@ -1,1 +1,1 @@
-cốt truyện chưa hài hước cần research kịch bản và điều chỉnh thêm
+Bản này hài hơn rồi, làm tiếp video khác
