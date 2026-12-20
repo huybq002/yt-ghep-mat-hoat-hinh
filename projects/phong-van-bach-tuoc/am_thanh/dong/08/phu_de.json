@@ -1,0 +1,57 @@
+[
+ {
+  "chu": "ANH",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.357
+ },
+ {
+  "chu": "LÀM",
+  "bat_dau": 0.357,
+  "ket_thuc": 0.535
+ },
+ {
+  "chu": "VIỆC",
+  "bat_dau": 0.535,
+  "ket_thuc": 0.736
+ },
+ {
+  "chu": "CỦA",
+  "bat_dau": 0.736,
+  "ket_thuc": 0.881
+ },
+ {
+  "chu": "TÁM",
+  "bat_dau": 0.881,
+  "ket_thuc": 1.116
+ },
+ {
+  "chu": "NGƯỜI",
+  "bat_dau": 1.116,
+  "ket_thuc": 1.384
+ },
+ {
+  "chu": "LƯƠNG",
+  "bat_dau": 2.126,
+  "ket_thuc": 2.438
+ },
+ {
+  "chu": "THÌ",
+  "bat_dau": 2.438,
+  "ket_thuc": 2.662
+ },
+ {
+  "chu": "CỦA",
+  "bat_dau": 2.662,
+  "ket_thuc": 2.773
+ },
+ {
+  "chu": "MỘT",
+  "bat_dau": 2.773,
+  "ket_thuc": 2.974
+ },
+ {
+  "chu": "NGƯỜI",
+  "bat_dau": 2.974,
+  "ket_thuc": 3.275
+ }
+]

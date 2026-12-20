@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "Anh",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.379
+ },
+ {
+  "chu": "có",
+  "bat_dau": 0.379,
+  "ket_thuc": 0.491
+ },
+ {
+  "chu": "kỹ",
+  "bat_dau": 0.491,
+  "ket_thuc": 0.658
+ },
+ {
+  "chu": "năng",
+  "bat_dau": 0.658,
+  "ket_thuc": 0.848
+ },
+ {
+  "chu": "gì",
+  "bat_dau": 0.848,
+  "ket_thuc": 1.104
+ }
+]

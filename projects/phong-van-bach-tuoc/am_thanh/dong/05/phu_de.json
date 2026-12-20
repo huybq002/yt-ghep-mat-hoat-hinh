@@ -1,0 +1,37 @@
+[
+ {
+  "chu": "TAY",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.377
+ },
+ {
+  "chu": "SỐ",
+  "bat_dau": 0.377,
+  "ket_thuc": 0.582
+ },
+ {
+  "chu": "BA",
+  "bat_dau": 0.582,
+  "ket_thuc": 0.756
+ },
+ {
+  "chu": "GỬI",
+  "bat_dau": 0.756,
+  "ket_thuc": 0.93
+ },
+ {
+  "chu": "NHẦM",
+  "bat_dau": 0.93,
+  "ket_thuc": 1.166
+ },
+ {
+  "chu": "CHO",
+  "bat_dau": 1.166,
+  "ket_thuc": 1.278
+ },
+ {
+  "chu": "SẾP",
+  "bat_dau": 1.278,
+  "ket_thuc": 1.534
+ }
+]

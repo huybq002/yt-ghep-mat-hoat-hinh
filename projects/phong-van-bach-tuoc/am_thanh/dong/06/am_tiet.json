@@ -1,0 +1,27 @@
+[
+ {
+  "chu": "Thôi",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.346
+ },
+ {
+  "chu": "được",
+  "bat_dau": 0.346,
+  "ket_thuc": 0.591
+ },
+ {
+  "chu": "Anh",
+  "bat_dau": 1.333,
+  "ket_thuc": 1.579
+ },
+ {
+  "chu": "được",
+  "bat_dau": 1.579,
+  "ket_thuc": 1.758
+ },
+ {
+  "chu": "nhận",
+  "bat_dau": 1.758,
+  "ket_thuc": 2.126
+ }
+]

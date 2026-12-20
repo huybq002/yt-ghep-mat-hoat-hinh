@@ -1,0 +1,93 @@
+{
+ "dong": [
+  {
+   "i": 0,
+   "sp": "N",
+   "txt": "Hôm_nay, bạch_tuộc đi phỏng_vấn xin việc.",
+   "start": 0.25,
+   "end": 2.938,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/00/giong_doc.mp3"
+  },
+  {
+   "i": 1,
+   "sp": "D",
+   "txt": "Anh có kỹ_năng gì?",
+   "start": 3.218,
+   "end": 5.09,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/01/giong_doc.mp3"
+  },
+  {
+   "i": 2,
+   "sp": "O",
+   "txt": "Tôi làm được tám việc cùng một lúc!",
+   "start": 5.37,
+   "end": 7.482,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/02/giong_doc.mp3"
+  },
+  {
+   "i": 3,
+   "sp": "D",
+   "txt": "Tuyệt_vời. Anh biết gõ máy_tính không?",
+   "start": 7.762,
+   "end": 11.17,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/03/giong_doc.mp3"
+  },
+  {
+   "i": 4,
+   "sp": "O",
+   "txt": "Biết chứ! Mỗi tay gõ một cái email!",
+   "start": 11.45,
+   "end": 14.594,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/04/giong_doc.mp3"
+  },
+  {
+   "i": 5,
+   "sp": "N",
+   "txt": "Tay số ba gửi nhầm cho sếp.",
+   "start": 14.874,
+   "end": 17.082,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/05/giong_doc.mp3"
+  },
+  {
+   "i": 6,
+   "sp": "D",
+   "txt": "Thôi được. Anh được nhận.",
+   "start": 17.362,
+   "end": 20.242,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/06/giong_doc.mp3"
+  },
+  {
+   "i": 7,
+   "sp": "O",
+   "txt": "Thật hả? Vậy lương bao_nhiêu?",
+   "start": 20.522,
+   "end": 23.21,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/07/giong_doc.mp3"
+  },
+  {
+   "i": 8,
+   "sp": "D",
+   "txt": "Anh làm việc của tám người. Lương thì của một người.",
+   "start": 23.49,
+   "end": 27.522,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/08/giong_doc.mp3"
+  },
+  {
+   "i": 9,
+   "sp": "O",
+   "txt": "...",
+   "sil": true,
+   "start": 27.802,
+   "end": 28.902
+  },
+  {
+   "i": 10,
+   "sp": "N",
+   "txt": "Bạch_tuộc quyết_định bò về nhà.",
+   "start": 29.152,
+   "end": 31.288,
+   "mp3": "/home/user/yt-ghep-mat-hoat-hinh/projects/phong-van-bach-tuoc/dung/../am_thanh/dong/10/giong_doc.mp3"
+  }
+ ],
+ "tong": 33.77
+}

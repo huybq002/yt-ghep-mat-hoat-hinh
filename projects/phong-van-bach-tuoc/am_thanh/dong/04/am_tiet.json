@@ -1,0 +1,42 @@
+[
+ {
+  "chu": "Biết",
+  "bat_dau": 0.117,
+  "ket_thuc": 0.29
+ },
+ {
+  "chu": "chứ",
+  "bat_dau": 0.29,
+  "ket_thuc": 0.512
+ },
+ {
+  "chu": "Mỗi",
+  "bat_dau": 1.163,
+  "ket_thuc": 1.308
+ },
+ {
+  "chu": "tay",
+  "bat_dau": 1.308,
+  "ket_thuc": 1.529
+ },
+ {
+  "chu": "gõ",
+  "bat_dau": 1.529,
+  "ket_thuc": 1.702
+ },
+ {
+  "chu": "một",
+  "bat_dau": 1.702,
+  "ket_thuc": 1.894
+ },
+ {
+  "chu": "cái",
+  "bat_dau": 1.894,
+  "ket_thuc": 2.087
+ },
+ {
+  "chu": "email",
+  "bat_dau": 2.087,
+  "ket_thuc": 2.49
+ }
+]

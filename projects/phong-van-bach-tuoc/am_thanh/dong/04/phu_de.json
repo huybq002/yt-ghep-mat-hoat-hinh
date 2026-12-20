@@ -1,0 +1,42 @@
+[
+ {
+  "chu": "BIẾT",
+  "bat_dau": 0.117,
+  "ket_thuc": 0.29
+ },
+ {
+  "chu": "CHỨ",
+  "bat_dau": 0.29,
+  "ket_thuc": 0.512
+ },
+ {
+  "chu": "MỖI",
+  "bat_dau": 1.163,
+  "ket_thuc": 1.308
+ },
+ {
+  "chu": "TAY",
+  "bat_dau": 1.308,
+  "ket_thuc": 1.529
+ },
+ {
+  "chu": "GÕ",
+  "bat_dau": 1.529,
+  "ket_thuc": 1.702
+ },
+ {
+  "chu": "MỘT",
+  "bat_dau": 1.702,
+  "ket_thuc": 1.894
+ },
+ {
+  "chu": "CÁI",
+  "bat_dau": 1.894,
+  "ket_thuc": 2.087
+ },
+ {
+  "chu": "EMAIL",
+  "bat_dau": 2.087,
+  "ket_thuc": 2.49
+ }
+]

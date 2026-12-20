@@ -1,0 +1,32 @@
+[
+ {
+  "chu": "TUYỆT VỜI",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.636
+ },
+ {
+  "chu": "ANH",
+  "bat_dau": 1.378,
+  "ket_thuc": 1.624
+ },
+ {
+  "chu": "BIẾT",
+  "bat_dau": 1.624,
+  "ket_thuc": 1.813
+ },
+ {
+  "chu": "GÕ",
+  "bat_dau": 1.813,
+  "ket_thuc": 1.992
+ },
+ {
+  "chu": "MÁY TÍNH",
+  "bat_dau": 1.992,
+  "ket_thuc": 2.371
+ },
+ {
+  "chu": "KHÔNG",
+  "bat_dau": 2.371,
+  "ket_thuc": 2.65
+ }
+]

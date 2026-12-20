@@ -1,0 +1,32 @@
+[
+ {
+  "chu": "Thật",
+  "bat_dau": 0.108,
+  "ket_thuc": 0.242
+ },
+ {
+  "chu": "hả",
+  "bat_dau": 0.242,
+  "ket_thuc": 0.54
+ },
+ {
+  "chu": "Vậy",
+  "bat_dau": 1.202,
+  "ket_thuc": 1.375
+ },
+ {
+  "chu": "lương",
+  "bat_dau": 1.375,
+  "ket_thuc": 1.606
+ },
+ {
+  "chu": "bao",
+  "bat_dau": 1.606,
+  "ket_thuc": 1.779
+ },
+ {
+  "chu": "nhiêu",
+  "bat_dau": 1.779,
+  "ket_thuc": 2.019
+ }
+]

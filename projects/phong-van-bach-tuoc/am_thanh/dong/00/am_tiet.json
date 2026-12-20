@@ -1,0 +1,47 @@
+[
+ {
+  "chu": "Hôm",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.315
+ },
+ {
+  "chu": "nay",
+  "bat_dau": 0.315,
+  "ket_thuc": 0.571
+ },
+ {
+  "chu": "bạch",
+  "bat_dau": 0.705,
+  "ket_thuc": 0.92
+ },
+ {
+  "chu": "tuộc",
+  "bat_dau": 0.92,
+  "ket_thuc": 1.094
+ },
+ {
+  "chu": "đi",
+  "bat_dau": 1.094,
+  "ket_thuc": 1.227
+ },
+ {
+  "chu": "phỏng",
+  "bat_dau": 1.227,
+  "ket_thuc": 1.473
+ },
+ {
+  "chu": "vấn",
+  "bat_dau": 1.473,
+  "ket_thuc": 1.627
+ },
+ {
+  "chu": "xin",
+  "bat_dau": 1.627,
+  "ket_thuc": 1.811
+ },
+ {
+  "chu": "việc",
+  "bat_dau": 1.811,
+  "ket_thuc": 1.995
+ }
+]

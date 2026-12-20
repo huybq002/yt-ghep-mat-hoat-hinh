@@ -1,0 +1,32 @@
+[
+ {
+  "chu": "HÔM NAY",
+  "bat_dau": 0.1,
+  "ket_thuc": 0.571
+ },
+ {
+  "chu": "BẠCH TUỘC",
+  "bat_dau": 0.705,
+  "ket_thuc": 1.094
+ },
+ {
+  "chu": "ĐI",
+  "bat_dau": 1.094,
+  "ket_thuc": 1.227
+ },
+ {
+  "chu": "PHỎNG VẤN",
+  "bat_dau": 1.227,
+  "ket_thuc": 1.627
+ },
+ {
+  "chu": "XIN",
+  "bat_dau": 1.627,
+  "ket_thuc": 1.811
+ },
+ {
+  "chu": "VIỆC",
+  "bat_dau": 1.811,
+  "ket_thuc": 1.995
+ }
+]
